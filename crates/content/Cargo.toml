@@ -1,0 +1,9 @@
+[package]
+name = "remiendos-content"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde.workspace = true
+ron.workspace = true
+remiendos-core.workspace = true

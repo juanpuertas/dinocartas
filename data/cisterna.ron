@@ -1,0 +1,109 @@
+// Sala 5 de la campaña: críticos y posición. Los combates van de más fácil a más difícil.
+(
+  id: "cisterna",
+  nombre: "La Cisterna",
+  material: Agua,
+  pisos: [Combate, Combate, Evento, Combate, Taller, Combate, Combate, Elite, Evento, Combate, Combate, Jefe],
+  intro: [
+    "El agua del taller acaba aquí, quieta y tan clara que da miedo pisarla.",
+    "En el fondo no hay piedras, sino recuerdos: el primer patrón, la primera puntada, Terrón sin ojos todavía.",
+    "En la orilla están sus botas, una junto a la otra.",
+  ],
+  ecos: [
+    ("veleta_amiga", "Un hilo de aire baja por el canalón y riza el agua. La Veleta sigue señalando."),
+    ("ovillo_guardado", "El ovillo tira hacia el fondo, como si reconociera el agua."),
+    ("leyo_la_carta", "Os habéis abrigado. Aun así, hace el frío que ella avisó."),
+    ("bufanda_en_mano", "Dejáis la bufanda junto a las botas. Hacen juego."),
+  ],
+  cierre: "El agua baja y descubre una puerta redonda, tapizada de seda. Detrás se oye coser: es el Insectario.",
+  combates: [
+    (nombre: "Gotas Rebeldes", texto: "Cada una por su cuenta no asusta. Nunca vienen de una en una.", bot: Oficial, vida: 115, aspecto: "", reglas: [], equipo: (
+      (nombre: "Gotín", cuerpo: Agua, piezas: ("agua_cabeza_4", "agua_manos", "agua_lomo", "agua_cola_2"), nucleo: "nucleo_agua"),
+      (nombre: "Gotón", cuerpo: Agua, piezas: ("agua_cabeza_2", "agua_manos_4", "agua_lomo_2", "agua_cola"), nucleo: "nucleo_agua_4"),
+      (nombre: "Charquito", cuerpo: Planta, piezas: ("planta_cabeza_4", "planta_manos", "planta_lomo_4", "planta_cola_3"), nucleo: "nucleo_planta"),
+    )),
+    (nombre: "Peces de Hojalata", texto: "Se les da cuerda por la cola. Procura no hacerlo.", bot: Oficial, vida: 119, aspecto: "", reglas: [], equipo: (
+      (nombre: "Sardina", cuerpo: Agua, piezas: ("agua_cabeza_3", "agua_manos_2", "agua_lomo_3", "agua_cola_2"), nucleo: "nucleo_agua_2"),
+      (nombre: "Bisagra", cuerpo: Rayo, piezas: ("rayo_cabeza_3", "rayo_manos_2", "rayo_lomo_3", "rayo_cola_4"), nucleo: "nucleo_rayo_4"),
+      (nombre: "Anzuelo", cuerpo: Agua, piezas: ("agua_cabeza", "agua_manos", "agua_lomo_4", "agua_cola_3"), nucleo: "nucleo_agua_3"),
+    )),
+    (nombre: "Los Buzos", texto: "Bajaron a por una moneda y se quedaron a vivir.", bot: Oficial, vida: 114, aspecto: "", reglas: [], equipo: (
+      (nombre: "Escafandra", cuerpo: Tierra, piezas: ("tierra_cabeza_2", "tierra_manos_3", "tierra_lomo_2", "tierra_cola"), nucleo: "nucleo_tierra_3"),
+      (nombre: "Tubo", cuerpo: Aire, piezas: ("aire_cabeza_2", "aire_manos_2", "aire_lomo_3", "aire_cola_3"), nucleo: "nucleo_aire"),
+      (nombre: "Plomada", cuerpo: Tierra, piezas: ("tierra_cabeza_3", "tierra_manos_2", "tierra_lomo", "tierra_cola_4"), nucleo: "nucleo_tierra"),
+    )),
+    (nombre: "Cañerías", texto: "Gorgotean antes de atacar. Es de agradecer.", bot: Oficial, vida: 127, aspecto: "", reglas: [], equipo: (
+      (nombre: "Codo", cuerpo: Rayo, piezas: ("rayo_cabeza_3", "rayo_manos_3", "rayo_lomo_2", "rayo_cola_2"), nucleo: "nucleo_rayo"),
+      (nombre: "Sifón", cuerpo: Agua, piezas: ("agua_cabeza_4", "agua_manos_4", "agua_lomo_4", "agua_cola_3"), nucleo: "nucleo_agua_4"),
+      (nombre: "Grifo", cuerpo: Agua, piezas: ("agua_cabeza_3", "agua_manos_3", "agua_lomo", "agua_cola"), nucleo: "nucleo_agua"),
+    )),
+    (nombre: "Reflejos", texto: "Se mueven un poco antes que vosotros.", bot: Oficial, vida: 131, aspecto: "", reglas: [], equipo: (
+      (nombre: "Nórret", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos", "tierra_lomo", "tierra_cola"), nucleo: "nucleo_tierra"),
+      (nombre: "Nócipas", cuerpo: Agua, piezas: ("agua_cabeza", "agua_manos", "agua_lomo", "agua_cola"), nucleo: "nucleo_agua"),
+      (nombre: "Návlih", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos", "insecto_lomo", "insecto_cola"), nucleo: "nucleo_insecto"),
+    )),
+    (nombre: "Algas Viejas", texto: "Llevan aquí desde el primer cubo.", bot: Oficial, vida: 135, aspecto: "", reglas: [], equipo: (
+      (nombre: "Ova", cuerpo: Planta, piezas: ("planta_cabeza_2", "planta_manos_2", "planta_lomo_2", "planta_cola_2"), nucleo: "nucleo_planta_2"),
+      (nombre: "Verdín", cuerpo: Planta, piezas: ("planta_cabeza", "planta_manos_4", "planta_lomo_3", "planta_cola"), nucleo: "nucleo_planta_4"),
+      (nombre: "Medusa", cuerpo: Agua, piezas: ("agua_cabeza", "agua_manos_3", "agua_lomo_2", "agua_cola_3"), nucleo: "nucleo_agua_2"),
+    )),
+    (nombre: "Naufragio en Miniatura", texto: "El barco cabe en una botella. La tripulación, no.", bot: Maestra, vida: 114, aspecto: "", reglas: [], equipo: (
+      (nombre: "Mascarón", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos_4", "tierra_lomo_3", "tierra_cola_2"), nucleo: "nucleo_tierra_4"),
+      (nombre: "Ancla Rota", cuerpo: Agua, piezas: ("agua_cabeza_3", "agua_manos_4", "agua_lomo_2", "agua_cola_4"), nucleo: "nucleo_agua_3"),
+      (nombre: "Gavia", cuerpo: Aire, piezas: ("aire_cabeza_3", "aire_manos_3", "aire_lomo_2", "aire_cola"), nucleo: "nucleo_aire_2"),
+    )),
+    (nombre: "Las Mareas Chicas", texto: "Suben cuando quieren y bajan cuando no miras.", bot: Maestra, vida: 118, aspecto: "", reglas: [], equipo: (
+      (nombre: "Pleamar", cuerpo: Agua, piezas: ("agua_cabeza_2", "agua_manos_3", "agua_lomo_2", "agua_cola_4"), nucleo: "nucleo_agua"),
+      (nombre: "Bajamar", cuerpo: Agua, piezas: ("agua_cabeza_3", "agua_manos", "agua_lomo_3", "agua_cola_3"), nucleo: "nucleo_agua_2"),
+      (nombre: "Resol", cuerpo: Rayo, piezas: ("rayo_cabeza_2", "rayo_manos_4", "rayo_lomo_3", "rayo_cola"), nucleo: "nucleo_rayo_3"),
+    )),
+    (nombre: "Guardianes del Fondo", texto: "No protegen un tesoro. Protegen un silencio.", bot: Maestra, vida: 122, aspecto: "", reglas: [], equipo: (
+      (nombre: "Peñasco", cuerpo: Tierra, piezas: ("tierra_cabeza_2", "tierra_manos_2", "tierra_lomo_2", "tierra_cola"), nucleo: "nucleo_tierra_2"),
+      (nombre: "Abisal", cuerpo: Agua, piezas: ("agua_cabeza_3", "agua_manos_3", "agua_lomo_4", "agua_cola"), nucleo: "nucleo_agua_3"),
+      (nombre: "Linterna", cuerpo: Insecto, piezas: ("insecto_cabeza_2", "insecto_manos_3", "insecto_lomo_3", "insecto_cola_2"), nucleo: "nucleo_insecto_4"),
+    )),
+  ],
+  elites: [
+    (nombre: "El Remolino", texto: "Cada dos rondas la corriente cambia las filas: el que va delante en cada equipo pasa al fondo.", bot: Maestra, vida: 116, aspecto: "", reglas: [Marea(cada: 2)], equipo: (
+      (nombre: "Tragón", cuerpo: Agua, piezas: ("agua_cabeza_2", "agua_manos_4", "agua_lomo_2", "agua_cola_4"), nucleo: "nucleo_agua"),
+      (nombre: "Espiral", cuerpo: Aire, piezas: ("aire_cabeza", "aire_manos_2", "aire_lomo", "aire_cola_3"), nucleo: "nucleo_aire"),
+      (nombre: "Embudo", cuerpo: Tierra, piezas: ("tierra_cabeza_2", "tierra_manos_3", "tierra_lomo", "tierra_cola_3"), nucleo: "nucleo_tierra"),
+    )),
+    (nombre: "El Agua Cristalina", texto: "Todo se ve con tanta claridad que nadie falla: todos tienen un 25 % más de crítico.", bot: Maestra, vida: 114, aspecto: "", reglas: [Cristalina(critico: 25)], equipo: (
+      (nombre: "Prisma", cuerpo: Agua, piezas: ("agua_cabeza", "agua_manos_2", "agua_lomo_4", "agua_cola"), nucleo: "nucleo_agua"),
+      (nombre: "Lente", cuerpo: Insecto, piezas: ("insecto_cabeza_2", "insecto_manos_3", "insecto_lomo", "insecto_cola_4"), nucleo: "nucleo_insecto_4"),
+      (nombre: "Destello", cuerpo: Rayo, piezas: ("rayo_cabeza_2", "rayo_manos", "rayo_lomo_3", "rayo_cola_2"), nucleo: "nucleo_rayo_3"),
+    )),
+  ],
+  jefe: (nombre: "La Marea Quieta", texto: "Empieza cada ronda con 80 de escudo. Un golpe crítico rompe su calma y la deja sin él la ronda siguiente. Cada dos rondas, el que va delante en cada equipo pasa al fondo.", bot: Maestra, vida: 112, aspecto: "marea", reglas: [Calma(escudo: 80), Marea(cada: 2)], equipo: (
+      (nombre: "La Marea Quieta", cuerpo: Agua, piezas: ("agua_cabeza_2", "agua_manos", "agua_lomo_2", "agua_cola"), nucleo: "nucleo_agua_4"),
+      (nombre: "Oleaje", cuerpo: Agua, piezas: ("agua_cabeza_4", "agua_manos_2", "agua_lomo_3", "agua_cola_3"), nucleo: "nucleo_agua_3"),
+      (nombre: "Coral", cuerpo: Planta, piezas: ("planta_cabeza_2", "planta_manos_2", "planta_lomo_3", "planta_cola_2"), nucleo: "nucleo_planta_3"),
+    )),
+  eventos: [
+    (titulo: "Las botas", texto: "Están secas por fuera y húmedas por dentro.", opciones: [
+      (texto: "Vaciarlas y ponerlas a secar", efectos: [Curar(30), Decision("botas_secas")], resultado: "Cuando vuelva, no tendrá frío en los pies."),
+      (texto: "Buscar dentro", efectos: [Pieza], resultado: "En la puntera había una pieza, envuelta en un calcetín."),
+    ]),
+    (titulo: "Un recuerdo en el fondo", texto: "Ella, muy joven, cose un dinosaurio torcido. Se ríe sola.", opciones: [
+      (texto: "Quedaros mirando", efectos: [Curar(40), Decision("vio_el_recuerdo")], resultado: "El dinosaurio torcido sois un poco vosotros."),
+      (texto: "Bucear hasta tocarlo", efectos: [Herir(15), Vida(30)], resultado: "Se deshace entre las patas, pero algo se os queda dentro."),
+    ]),
+    (titulo: "Botella con mensaje", texto: "El tapón está lacrado con cera de abeja.", opciones: [
+      (texto: "Abrirla", efectos: [Pieza, Herir(10)], resultado: "La cera muerde. El mensaje dice «Cuidado con la cera»."),
+      (texto: "Devolverla al agua", efectos: [Curar(25)], resultado: "Alguien la estará esperando."),
+    ]),
+    (titulo: "La fuente de los deseos", texto: "Hay más botones que monedas.", opciones: [
+      (texto: "Echar un botón", efectos: [Herir(10), Vida(30)], resultado: "Pedís lo mismo los tres, sin poneros de acuerdo."),
+      (texto: "Recoger los que brillan", efectos: [Pieza], resultado: "Eran deseos ya cumplidos. No creéis que le importe a nadie."),
+    ]),
+    (titulo: "Agua tibia", texto: "Un rincón de la Cisterna humea. Don Remache, allá arriba, hace bien su trabajo.", opciones: [
+      (texto: "Bañaros", efectos: [Curar(50)], resultado: "Salís arrugados y contentos."),
+      (texto: "Lavar los remiendos", efectos: [Vida(20), Curar(10)], resultado: "Los colores vuelven a ser los del primer día."),
+    ]),
+  ],
+  final_: (titulo: "Lo que guarda el agua", texto: "La Marea Quieta os enseña el último recuerdo: la Relojera se mira las manos y tira de un hilo que le sale de la muñeca. «Cada uno de vosotros lleva un trozo de su tiempo», dice el agua. «Le queda para una puntada».", opciones: [
+      (texto: "Pedirle que lo guarde todo", efectos: [Curar(100), Decision("marea_guarda")], resultado: "«Lo he guardado siempre», contesta. «Está ahí detrás. La Reina la sujeta como puede»."),
+      (texto: "Llevaros una gota", efectos: [Curar(100), Vida(35), Decision("gota_de_memoria")], resultado: "Dentro cabe una tarde entera. La puerta de seda se abre sola."),
+    ]),
+)

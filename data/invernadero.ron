@@ -1,0 +1,109 @@
+// Sala 3 de la campaña: estados y curación. Los combates van de más fácil a más difícil.
+(
+  id: "invernadero",
+  nombre: "El Invernadero",
+  material: Planta,
+  pisos: [Combate, Combate, Evento, Combate, Taller, Combate, Combate, Elite, Evento, Combate, Combate, Jefe],
+  intro: [
+    "Aquí nadie ha dejado de regar. Las macetas han crecido hasta romper los cristales y buscar el cielo.",
+    "Entre las hojas cuelgan juguetes dormidos, cosidos con raíz en vez de con hilo.",
+    "Respiran. Y uno de ellos lleva puesto un dedal de la Relojera.",
+  ],
+  ecos: [
+    ("remache_descansa", "Por las tuberías llega un ronquido lejano. Don Remache mantiene tibio el aire para vosotros."),
+    ("pieza_de_caldera", "La pieza de la caldera os calienta el bolsillo, y las hojas se inclinan a vuestro paso."),
+    ("carta_de_remache", "Al final la carta de Don Remache solo decía: «Riega a la Madre. No la despiertes»."),
+  ],
+  cierre: "Una escalera de caracol sube entre las enredaderas. Arriba silba el viento: es el Altillo.",
+  combates: [
+    (nombre: "Los Esquejes", texto: "Acaban de brotar y ya quieren mandar.", bot: Oficial, vida: 90, aspecto: "", reglas: [], equipo: (
+      (nombre: "Plantón", cuerpo: Planta, piezas: ("planta_cabeza", "planta_manos", "planta_lomo_4", "planta_cola"), nucleo: "nucleo_planta"),
+      (nombre: "Brotecito", cuerpo: Planta, piezas: ("planta_cabeza_4", "planta_manos_4", "planta_lomo", "planta_cola_3"), nucleo: "nucleo_planta"),
+      (nombre: "Terroncillo", cuerpo: Tierra, piezas: ("tierra_cabeza_4", "tierra_manos", "tierra_lomo", "tierra_cola_4"), nucleo: "nucleo_tierra"),
+    )),
+    (nombre: "Jardineros Olvidados", texto: "Podan todo lo que sobresale. Tú sobresales.", bot: Oficial, vida: 95, aspecto: "", reglas: [], equipo: (
+      (nombre: "Rastrillo", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos_3", "tierra_lomo", "tierra_cola"), nucleo: "nucleo_tierra"),
+      (nombre: "Regadera", cuerpo: Agua, piezas: ("agua_cabeza_4", "agua_manos", "agua_lomo", "agua_cola_3"), nucleo: "nucleo_agua"),
+      (nombre: "Podón", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_3", "insecto_lomo", "insecto_cola"), nucleo: "nucleo_insecto"),
+    )),
+    (nombre: "El Hormiguero", texto: "Van en fila, y la fila no se acaba nunca.", bot: Oficial, vida: 100, aspecto: "", reglas: [], equipo: (
+      (nombre: "Obrera", cuerpo: Insecto, piezas: ("insecto_cabeza_2", "insecto_manos", "insecto_lomo_4", "insecto_cola"), nucleo: "nucleo_insecto"),
+      (nombre: "Soldado", cuerpo: Insecto, piezas: ("insecto_cabeza_4", "insecto_manos_2", "insecto_lomo_3", "insecto_cola_4"), nucleo: "nucleo_insecto_3"),
+      (nombre: "Nodriza", cuerpo: Planta, piezas: ("planta_cabeza_2", "planta_manos", "planta_lomo_3", "planta_cola"), nucleo: "nucleo_planta_3"),
+    )),
+    (nombre: "Moho en las Costuras", texto: "Empieza por un picor. Luego ya no puedes dejar de rascarte.", bot: Oficial, vida: 105, aspecto: "", reglas: [], equipo: (
+      (nombre: "Picor", cuerpo: Planta, piezas: ("planta_cabeza", "planta_manos_4", "planta_lomo", "planta_cola_2"), nucleo: "nucleo_planta_4"),
+      (nombre: "Verdete", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_3", "insecto_lomo_3", "insecto_cola"), nucleo: "nucleo_insecto_3"),
+      (nombre: "Humedad", cuerpo: Agua, piezas: ("agua_cabeza_4", "agua_manos_4", "agua_lomo_4", "agua_cola_3"), nucleo: "nucleo_agua_4"),
+    )),
+    (nombre: "Polinizadores", texto: "Muy trabajadores. Muy puntiagudos.", bot: Oficial, vida: 110, aspecto: "", reglas: [], equipo: (
+      (nombre: "Zumba", cuerpo: Insecto, piezas: ("insecto_cabeza_3", "insecto_manos_4", "insecto_lomo_2", "insecto_cola_4"), nucleo: "nucleo_insecto_4"),
+      (nombre: "Vilano", cuerpo: Aire, piezas: ("aire_cabeza_2", "aire_manos", "aire_lomo_2", "aire_cola"), nucleo: "nucleo_aire_2"),
+      (nombre: "Néctar", cuerpo: Planta, piezas: ("planta_cabeza_4", "planta_manos", "planta_lomo_4", "planta_cola_3"), nucleo: "nucleo_planta"),
+    )),
+    (nombre: "Las Enredaderas", texto: "Abrazan fuerte y no saben soltar.", bot: Oficial, vida: 115, aspecto: "", reglas: [], equipo: (
+      (nombre: "Lazo", cuerpo: Planta, piezas: ("planta_cabeza_3", "planta_manos_2", "planta_lomo_2", "planta_cola_2"), nucleo: "nucleo_planta_2"),
+      (nombre: "Nudo", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_2", "insecto_lomo_3", "insecto_cola_3"), nucleo: "nucleo_insecto"),
+      (nombre: "Zarza", cuerpo: Planta, piezas: ("planta_cabeza", "planta_manos_4", "planta_lomo", "planta_cola"), nucleo: "nucleo_planta_4"),
+    )),
+    (nombre: "Rocío Nocturno", texto: "Cura lo que toca, siempre que sea suyo.", bot: Maestra, vida: 95, aspecto: "", reglas: [], equipo: (
+      (nombre: "Relente", cuerpo: Agua, piezas: ("agua_cabeza_2", "agua_manos_2", "agua_lomo_2", "agua_cola"), nucleo: "nucleo_agua_4"),
+      (nombre: "Musguera", cuerpo: Planta, piezas: ("planta_cabeza_2", "planta_manos", "planta_lomo_3", "planta_cola_2"), nucleo: "nucleo_planta_3"),
+      (nombre: "Bruma", cuerpo: Aire, piezas: ("aire_cabeza_4", "aire_manos_2", "aire_lomo", "aire_cola_3"), nucleo: "nucleo_aire"),
+    )),
+    (nombre: "Los Injertos", texto: "Mitad máquina, mitad maceta y enfadados por entero.", bot: Maestra, vida: 100, aspecto: "", reglas: [], equipo: (
+      (nombre: "Hojalata", cuerpo: Rayo, piezas: ("planta_cabeza_3", "rayo_manos", "planta_lomo_2", "rayo_cola_2"), nucleo: "nucleo_planta_2"),
+      (nombre: "Rizoma", cuerpo: Planta, piezas: ("rayo_cabeza_2", "planta_manos_3", "rayo_lomo_2", "planta_cola_4"), nucleo: "nucleo_rayo_3"),
+      (nombre: "Esporón", cuerpo: Insecto, piezas: ("planta_cabeza", "insecto_manos_3", "insecto_lomo", "planta_cola_2"), nucleo: "nucleo_insecto_3"),
+    )),
+    (nombre: "Guardia de la Madre", texto: "No hablan alto, para no despertarla.", bot: Maestra, vida: 105, aspecto: "", reglas: [], equipo: (
+      (nombre: "Raigón", cuerpo: Planta, piezas: ("planta_cabeza_3", "planta_manos_3", "planta_lomo_2", "planta_cola_4"), nucleo: "nucleo_planta_2"),
+      (nombre: "Aroma", cuerpo: Planta, piezas: ("planta_cabeza_2", "planta_manos_4", "planta_lomo_3", "planta_cola"), nucleo: "nucleo_planta_3"),
+      (nombre: "Aguja", cuerpo: Insecto, piezas: ("insecto_cabeza_4", "insecto_manos_2", "insecto_lomo", "insecto_cola_4"), nucleo: "nucleo_insecto_3"),
+    )),
+  ],
+  elites: [
+    (nombre: "El Aspersor", texto: "Cada dos rondas riega a todo el mundo: cura 40 a cada criatura, tuya o suya. Concentra los golpes.", bot: Oficial, vida: 110, aspecto: "", reglas: [Riego(cada: 2, cura: 40)], equipo: (
+      (nombre: "Aspersor", cuerpo: Agua, piezas: ("agua_cabeza_2", "agua_manos_3", "agua_lomo_2", "agua_cola_4"), nucleo: "nucleo_agua_4"),
+      (nombre: "Manguera", cuerpo: Planta, piezas: ("planta_cabeza_4", "planta_manos_2", "planta_lomo", "planta_cola_2"), nucleo: "nucleo_planta"),
+      (nombre: "Goteo", cuerpo: Agua, piezas: ("agua_cabeza_4", "agua_manos", "agua_lomo", "agua_cola"), nucleo: "nucleo_agua"),
+    )),
+    (nombre: "La Nube de Polen", texto: "Cada dos rondas los que van delante estornudan: quedan Oxidados y golpean más flojo.", bot: Maestra, vida: 105, aspecto: "", reglas: [Polen(cada: 2, estado: Oxidado, rondas: 2)], equipo: (
+      (nombre: "Estornudo", cuerpo: Aire, piezas: ("aire_cabeza_4", "aire_manos_4", "aire_lomo_3", "aire_cola_3"), nucleo: "nucleo_aire"),
+      (nombre: "Pistilo", cuerpo: Planta, piezas: ("planta_cabeza", "planta_manos_4", "planta_lomo_3", "planta_cola"), nucleo: "nucleo_planta_4"),
+      (nombre: "Abejorro", cuerpo: Insecto, piezas: ("insecto_cabeza_4", "insecto_manos_3", "insecto_lomo_3", "insecto_cola_4"), nucleo: "nucleo_insecto_4"),
+    )),
+  ],
+  jefe:
+    (nombre: "Madre Liquen", texto: "Cada dos rondas deshilacha a tu dinosaurio más sano. Al cerrar cada ronda se cura 35 por cada uno de los tuyos con estados negativos. Límpiate o acaba rápido.", bot: Maestra, vida: 128, aspecto: "liquen", reglas: [Liquen(cada: 2, cura: 35)], equipo: (
+      (nombre: "Madre Liquen", cuerpo: Planta, piezas: ("planta_cabeza_2", "planta_manos", "planta_lomo_2", "planta_cola_2"), nucleo: "nucleo_planta"),
+      (nombre: "Retoñito", cuerpo: Planta, piezas: ("planta_cabeza", "planta_manos_4", "planta_lomo_3", "planta_cola"), nucleo: "nucleo_planta_3"),
+      (nombre: "Jardinera", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_2", "insecto_lomo", "insecto_cola_3"), nucleo: "nucleo_insecto"),
+    )),
+  eventos: [
+    (titulo: "La maceta que ronca", texto: "Algo duerme bajo la tierra y la levanta con cada respiración.", opciones: [
+      (texto: "Cantarle bajito", efectos: [Curar(35), Decision("canto_a_la_maceta")], resultado: "Asoma una hoja, os acaricia y vuelve a dormirse."),
+      (texto: "Escarbar", efectos: [Herir(15), Pieza], resultado: "Un mordisco, un bufido y una pieza llena de tierra."),
+    ]),
+    (titulo: "Fruta de trapo", texto: "Del árbol cuelgan frutos cosidos. Huelen a azúcar y a algodón.", opciones: [
+      (texto: "Comer una", efectos: [Curar(45)], resultado: "Está rellena de siestas."),
+      (texto: "Guardar las semillas", efectos: [Vida(25)], resultado: "Os las metéis bajo la costura y echan raíz enseguida."),
+    ]),
+    (titulo: "El juguete del dedal", texto: "Abre un ojo. «Me lo prestó ella», dice, y esconde la mano.", opciones: [
+      (texto: "Dejar que se lo quede", efectos: [Curar(20), Vida(10), Decision("dedal_regalado")], resultado: "«Subió con prisa», os confía. «Y lloraba un poco»."),
+      (texto: "Pedírselo", efectos: [Pieza, Decision("dedal_en_mano")], resultado: "Os lo entrega junto con algo que no sabía para qué servía."),
+    ]),
+    (titulo: "Agua verde", texto: "El estanque burbujea. En el fondo brilla algo redondo.", opciones: [
+      (texto: "Meter la pata", efectos: [Herir(20), Pieza], resultado: "Salís verdes hasta la rodilla, pero con premio."),
+      (texto: "Mirar los reflejos", efectos: [Curar(20)], resultado: "Durante un rato, nada tiene prisa."),
+    ]),
+    (titulo: "Tijeras de podar", texto: "Están clavadas en un tocón, con el mango gastado por su mano.", opciones: [
+      (texto: "Recortar los hilos sueltos", efectos: [Herir(10), Vida(30)], resultado: "Escuece, pero quedáis como nuevos."),
+      (texto: "Dejarlas en su sitio", efectos: [Curar(25)], resultado: "Una enredadera las abraza, agradecida."),
+    ]),
+  ],
+  final_: (titulo: "Raíz en vez de hilo", texto: "Madre Liquen baja la cabeza hasta el suelo. «El hilo se le acaba», susurra. «Vino a preguntarme si la raíz podría sujetaros. Le dije que sí, pero que dejaríais de poder marcharos».", opciones: [
+    (texto: "Aceptar una raíz pequeña", efectos: [Curar(100), Vida(35), Decision("raiz_aceptada")], resultado: "Un cosquilleo os recorre la costura. Aguanta. Y pesa un poco."),
+    (texto: "Preferir el hilo", efectos: [Curar(100), Decision("hilo_preferido")], resultado: "La Madre sonríe. «Eso mismo dijo ella. Subió a buscar más, allí donde sopla el viento»."),
+  ]),
+)

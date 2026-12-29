@@ -1,0 +1,109 @@
+// Sala 4 de la campaña: velocidad y cartas. Los combates van de más fácil a más difícil.
+(
+  id: "altillo",
+  nombre: "El Altillo de los Vientos",
+  material: Aire,
+  pisos: [Combate, Combate, Evento, Combate, Taller, Combate, Combate, Elite, Evento, Combate, Combate, Jefe],
+  intro: [
+    "Arriba del todo no hay techo, solo vigas y cielo. El viento entra por un lado y se lleva lo que no esté cosido.",
+    "Cometas, plumas y patrones de papel dan vueltas sin decidirse a caer.",
+    "Entre ellos vuela un ovillo. Está casi vacío, y el cabo que cuelga es del color de su pelo.",
+  ],
+  ecos: [
+    ("raiz_aceptada", "La raíz pequeña os sujeta al suelo mejor que el hilo. Las ráfagas os respetan."),
+    ("hilo_preferido", "El hilo canta con el viento. Suena a algo que ella tarareaba."),
+    ("dedal_en_mano", "El dedal silba en vuestro bolsillo cada vez que cambia el aire."),
+    ("dedal_regalado", "Desde el Invernadero sube una hoja con un recado: «Subió llorando. Bajó callada»."),
+  ],
+  cierre: "El canalón baja en espiral hasta el fondo del taller. Se oye agua. Es la Cisterna.",
+  combates: [
+    (nombre: "Cometas Sueltas", texto: "Nadie sujeta el cordel, y se nota.", bot: Oficial, vida: 105, aspecto: "", reglas: [], equipo: (
+      (nombre: "Rombo", cuerpo: Aire, piezas: ("aire_cabeza", "aire_manos", "aire_lomo_2", "aire_cola_2"), nucleo: "nucleo_aire"),
+      (nombre: "Cola Larga", cuerpo: Aire, piezas: ("aire_cabeza_2", "aire_manos_2", "aire_lomo", "aire_cola"), nucleo: "nucleo_aire"),
+      (nombre: "Carrete", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos", "insecto_lomo_2", "insecto_cola_3"), nucleo: "nucleo_insecto_2"),
+    )),
+    (nombre: "Bandada de Papel", texto: "Se doblan antes de romperse. Luego se desdoblan encima de ti.", bot: Oficial, vida: 108, aspecto: "", reglas: [], equipo: (
+      (nombre: "Grulla", cuerpo: Aire, piezas: ("aire_cabeza_3", "aire_manos", "aire_lomo_2", "aire_cola_4"), nucleo: "nucleo_aire_3"),
+      (nombre: "Avioncito", cuerpo: Aire, piezas: ("aire_cabeza", "aire_manos_3", "aire_lomo_4", "aire_cola_2"), nucleo: "nucleo_aire_2"),
+      (nombre: "Pajarita", cuerpo: Agua, piezas: ("agua_cabeza_3", "agua_manos_2", "agua_lomo", "agua_cola_2"), nucleo: "nucleo_agua_3"),
+    )),
+    (nombre: "Los Deshollinadores", texto: "Suben por dentro de las paredes y bajan por encima de cualquiera.", bot: Oficial, vida: 112, aspecto: "", reglas: [], equipo: (
+      (nombre: "Hollín", cuerpo: Tierra, piezas: ("tierra_cabeza_2", "tierra_manos_2", "tierra_lomo", "tierra_cola_3"), nucleo: "nucleo_tierra"),
+      (nombre: "Escobón", cuerpo: Planta, piezas: ("planta_cabeza_3", "planta_manos_2", "planta_lomo_2", "planta_cola_2"), nucleo: "nucleo_planta_2"),
+      (nombre: "Tizne", cuerpo: Rayo, piezas: ("rayo_cabeza", "rayo_manos_2", "rayo_lomo_3", "rayo_cola_2"), nucleo: "nucleo_rayo"),
+    )),
+    (nombre: "Veletas Menores", texto: "Señalan todas al mismo sitio: tú.", bot: Oficial, vida: 116, aspecto: "", reglas: [], equipo: (
+      (nombre: "Norte", cuerpo: Rayo, piezas: ("rayo_cabeza_2", "rayo_manos_4", "rayo_lomo_2", "rayo_cola"), nucleo: "nucleo_rayo_4"),
+      (nombre: "Giralda", cuerpo: Aire, piezas: ("aire_cabeza_4", "aire_manos_2", "aire_lomo_3", "aire_cola_4"), nucleo: "nucleo_aire_2"),
+      (nombre: "Sureño", cuerpo: Aire, piezas: ("aire_cabeza_3", "aire_manos_4", "aire_lomo_4", "aire_cola"), nucleo: "nucleo_aire"),
+    )),
+    (nombre: "Vigías de la Azotea", texto: "Ven venir a todo el mundo. Lo de dejar pasar lo llevan peor.", bot: Oficial, vida: 120, aspecto: "", reglas: [], equipo: (
+      (nombre: "Catalejo", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos_3", "tierra_lomo_2", "tierra_cola"), nucleo: "nucleo_tierra_2"),
+      (nombre: "Farolero", cuerpo: Insecto, piezas: ("insecto_cabeza_2", "insecto_manos_3", "insecto_lomo_2", "insecto_cola_2"), nucleo: "nucleo_insecto_4"),
+      (nombre: "Bengala", cuerpo: Rayo, piezas: ("rayo_cabeza_4", "rayo_manos", "rayo_lomo_2", "rayo_cola_3"), nucleo: "nucleo_rayo_3"),
+    )),
+    (nombre: "Tormenta en Frasco", texto: "Alguien quitó el corcho.", bot: Oficial, vida: 124, aspecto: "", reglas: [], equipo: (
+      (nombre: "Nubarrón", cuerpo: Agua, piezas: ("agua_cabeza_4", "agua_manos_3", "agua_lomo_4", "agua_cola_3"), nucleo: "nucleo_agua"),
+      (nombre: "Relámpago", cuerpo: Rayo, piezas: ("rayo_cabeza_4", "rayo_manos_4", "rayo_lomo", "rayo_cola_3"), nucleo: "nucleo_rayo_3"),
+      (nombre: "Ventolera", cuerpo: Aire, piezas: ("aire_cabeza", "aire_manos", "aire_lomo_3", "aire_cola_3"), nucleo: "nucleo_aire_4"),
+    )),
+    (nombre: "Las Golondrinas", texto: "Vuelven todos los años al mismo clavo.", bot: Maestra, vida: 105, aspecto: "", reglas: [], equipo: (
+      (nombre: "Tijereta", cuerpo: Aire, piezas: ("aire_cabeza_3", "aire_manos_4", "aire_lomo_2", "aire_cola_2"), nucleo: "nucleo_aire_3"),
+      (nombre: "Alero", cuerpo: Tierra, piezas: ("tierra_cabeza_2", "tierra_manos", "tierra_lomo_2", "tierra_cola_3"), nucleo: "nucleo_tierra_2"),
+      (nombre: "Migrante", cuerpo: Aire, piezas: ("aire_cabeza", "aire_manos_3", "aire_lomo", "aire_cola_4"), nucleo: "nucleo_aire"),
+    )),
+    (nombre: "Globos de Lona", texto: "Suben despacio y caen de golpe.", bot: Maestra, vida: 110, aspecto: "", reglas: [], equipo: (
+      (nombre: "Lastre", cuerpo: Tierra, piezas: ("tierra_cabeza_4", "tierra_manos_2", "tierra_lomo_2", "tierra_cola_2"), nucleo: "nucleo_tierra_3"),
+      (nombre: "Barquilla", cuerpo: Planta, piezas: ("planta_cabeza_2", "planta_manos_3", "planta_lomo_3", "planta_cola_4"), nucleo: "nucleo_planta_3"),
+      (nombre: "Quemador", cuerpo: Rayo, piezas: ("rayo_cabeza_3", "rayo_manos", "rayo_lomo_3", "rayo_cola_3"), nucleo: "nucleo_rayo_2"),
+    )),
+    (nombre: "La Escolta del Gallo", texto: "Desfilan contra el viento para que se note el esfuerzo.", bot: Maestra, vida: 114, aspecto: "", reglas: [], equipo: (
+      (nombre: "Espolón", cuerpo: Tierra, piezas: ("tierra_cabeza_3", "tierra_manos_4", "tierra_lomo_3", "tierra_cola_2"), nucleo: "nucleo_tierra_4"),
+      (nombre: "Clarín", cuerpo: Aire, piezas: ("aire_cabeza_4", "aire_manos_4", "aire_lomo_2", "aire_cola_3"), nucleo: "nucleo_aire_3"),
+      (nombre: "Gallardete", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_4", "insecto_lomo_2", "insecto_cola_4"), nucleo: "nucleo_insecto_4"),
+    )),
+  ],
+  elites: [
+    (nombre: "El Coleccionista de Corrientes", texto: "Al cerrar cada ronda, una ráfaga se lleva las cartas más antiguas de quien guarde más de 5. Mejor jugarlas que perderlas.", bot: Maestra, vida: 108, aspecto: "", reglas: [Rafaga(limite: 5)], equipo: (
+      (nombre: "Fuelle", cuerpo: Aire, piezas: ("aire_cabeza_2", "aire_manos_2", "aire_lomo_3", "aire_cola"), nucleo: "nucleo_aire_4"),
+      (nombre: "Abanico", cuerpo: Planta, piezas: ("planta_cabeza_4", "planta_manos_4", "planta_lomo", "planta_cola_3"), nucleo: "nucleo_planta_4"),
+      (nombre: "Soplillo", cuerpo: Aire, piezas: ("aire_cabeza_4", "aire_manos", "aire_lomo_2", "aire_cola_2"), nucleo: "nucleo_aire"),
+    )),
+    (nombre: "Las Cometas Gemelas", texto: "El viento gira cada ronda. Cuando sopla en contra, los más lentos actúan primero.", bot: Maestra, vida: 116, aspecto: "", reglas: [Viento(cada: 1)], equipo: (
+      (nombre: "Cara", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos_2", "tierra_lomo_2", "tierra_cola"), nucleo: "nucleo_tierra"),
+      (nombre: "Cruz", cuerpo: Aire, piezas: ("aire_cabeza_3", "aire_manos_3", "aire_lomo_2", "aire_cola_4"), nucleo: "nucleo_aire_2"),
+      (nombre: "Cordel", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_2", "insecto_lomo", "insecto_cola_4"), nucleo: "nucleo_insecto_3"),
+    )),
+  ],
+  jefe: (nombre: "La Veleta", texto: "El viento gira cada ronda. A favor, sopla sobre tu dinosaurio más lento; en contra, actúan primero los lentos y sopla sobre el más rápido. Y se lleva las cartas que guardes por encima de 6.", bot: Maestra, vida: 122, aspecto: "veleta", reglas: [Viento(cada: 1), Veleta(dano: 45), Rafaga(limite: 6)], equipo: (
+      (nombre: "La Veleta", cuerpo: Aire, piezas: ("aire_cabeza_3", "aire_manos_2", "aire_lomo_2", "aire_cola_4"), nucleo: "nucleo_aire_3"),
+      (nombre: "Rosa", cuerpo: Planta, piezas: ("planta_cabeza_2", "planta_manos_4", "planta_lomo_3", "planta_cola"), nucleo: "nucleo_planta_3"),
+      (nombre: "Remolino", cuerpo: Aire, piezas: ("aire_cabeza_4", "aire_manos", "aire_lomo", "aire_cola_2"), nucleo: "nucleo_aire"),
+    )),
+  eventos: [
+    (titulo: "El tendedero", texto: "Alguien dejó ropa de muñeco a secar hace mucho. Baila sola.", opciones: [
+      (texto: "Abrigaros un rato", efectos: [Curar(40)], resultado: "Huele a jabón y a tarde de domingo."),
+      (texto: "Descoser los bolsillos", efectos: [Herir(10), Pieza], resultado: "Una pinza os pellizca, pero en el bolsillo había algo."),
+    ]),
+    (titulo: "Una carta que no aterriza", texto: "El papel da vueltas a la altura justa para no poder cogerlo.", opciones: [
+      (texto: "Saltar hasta alcanzarla", efectos: [Herir(15), Vida(25), Decision("leyo_la_carta")], resultado: "«Si leéis esto, no me sigáis», dice. «Si me seguís, abrigaos»."),
+      (texto: "Dejarla volar", efectos: [Curar(25), Decision("carta_al_viento")], resultado: "El viento os da las gracias a su manera: durante un rato, para."),
+    ]),
+    (titulo: "El nido del reloj de cuco", texto: "El cuco ha hecho un nido de verdad. Hay tres huevos y un muelle.", opciones: [
+      (texto: "Arreglarle el muelle", efectos: [Vida(20), Curar(15), Decision("cuco_arreglado")], resultado: "Canta las tres. Son las siete, pero nadie se lo dice."),
+      (texto: "Pedirle una pluma", efectos: [Pieza], resultado: "Os da la que más le pica."),
+    ]),
+    (titulo: "La viga más larga", texto: "Cruza el vacío de lado a lado. Al final cuelga una bolsa.", opciones: [
+      (texto: "Cruzar", efectos: [Herir(20), Pieza], resultado: "No miréis abajo, os dijisteis. Mirasteis."),
+      (texto: "Sentaros a mirar", efectos: [Curar(30)], resultado: "Desde aquí se ve el taller entero. Es más pequeño de lo que recordabais."),
+    ]),
+    (titulo: "Molinillos", texto: "Cien molinillos de papel, todos parados menos uno.", opciones: [
+      (texto: "Soplar", efectos: [Curar(20), Vida(10)], resultado: "Giran los cien a la vez. Parece un aplauso."),
+      (texto: "Llevaros el que gira", efectos: [Vida(25)], resultado: "Sigue girando, ahora dentro de vosotros."),
+    ]),
+  ],
+  final_: (titulo: "Hacia dónde apunta", texto: "La Veleta deja de girar por primera vez en tres lunas. «Vino a buscar hilo y no encontró. Entonces me preguntó de dónde lo sacaba yo. Le dije lo que veía desde aquí arriba: que siempre lo había sacado de sí misma».", opciones: [
+      (texto: "Pedirle que os señale el camino", efectos: [Curar(100), Decision("veleta_amiga")], resultado: "Cruje, tiembla y apunta recta hacia abajo. «Bajó a la Cisterna, a acordarse de cuánto le quedaba»."),
+      (texto: "Guardar el ovillo casi vacío", efectos: [Curar(100), Vida(30), Decision("ovillo_guardado")], resultado: "Pesa menos que una pluma. Lo atáis con dos nudos, por si acaso."),
+    ]),
+)

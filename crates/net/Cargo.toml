@@ -1,0 +1,11 @@
+[package]
+name = "remiendos-net"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+remiendos-core.workspace = true
+remiendos-content.workspace = true
+remiendos-sim.workspace = true

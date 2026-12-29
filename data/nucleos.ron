@@ -1,0 +1,28 @@
+[
+  (id: "nucleo_tierra", nombre: "Corazón de Roca", material: Tierra, pasiva: EscudoPorRonda(15), obra: [Estado(Acolchado, 2, Propio), Curar(60)]),
+  (id: "nucleo_rayo", nombre: "Dinamo", material: Rayo, pasiva: EnergiaCada(5), obra: [Energia(3)]),
+  (id: "nucleo_agua", nombre: "Gota Madre", material: Agua, pasiva: Critico(10), obra: [Estado(Agrietado, 3, Blanco), Estado(Pulido, 2, Propio)]),
+  (id: "nucleo_aire", nombre: "Remolino", material: Aire, pasiva: CartaCada(3), obra: [Robar(3)]),
+  (id: "nucleo_insecto", nombre: "Panal Zumbante", material: Insecto, pasiva: Puntada(10), obra: [Estado(Enredado, 2, Blanco), Estado(Aturdido, 1, Blanco)]),
+  (id: "nucleo_planta", nombre: "Semilla Dormida", material: Planta, pasiva: CuraPorRonda(12), obra: [Curar(120)]),
+
+  // Variantes 2 a 4
+  (id: "nucleo_tierra_2", nombre: "Piedra Angular", material: Tierra, pasiva: Costura(15), obra: [CurarAliado(80)]),
+  (id: "nucleo_tierra_3", nombre: "Veta Tibia", material: Tierra, pasiva: Firmeza(20), obra: [Limpiar, Curar(80)]),
+  (id: "nucleo_tierra_4", nombre: "Geoda Erizada", material: Tierra, pasiva: Espinas(12), obra: [Estado(Provocar, 2, Propio), Estado(Acolchado, 2, Propio)]),
+  (id: "nucleo_rayo_2", nombre: "Batería de Reserva", material: Rayo, pasiva: Herencia(1), obra: [Energia(2), Robar(1)]),
+  (id: "nucleo_rayo_3", nombre: "Corazón de Cobre", material: Rayo, pasiva: Furia(20), obra: [Estado(Animado, 3, Propio)]),
+  (id: "nucleo_rayo_4", nombre: "Reloj de Chispas", material: Rayo, pasiva: Veloz(8), obra: [QuitarEnergia(3)]),
+  (id: "nucleo_agua_2", nombre: "Perla Paciente", material: Agua, pasiva: PrimerGolpe(15), obra: [Estado(Empapado, 3, Blanco), Estado(Agrietado, 2, Blanco)]),
+  (id: "nucleo_agua_3", nombre: "Corriente Fría", material: Agua, pasiva: Relevo(15), obra: [QuitarEnergia(2), Estado(Empapado, 2, Blanco)]),
+  (id: "nucleo_agua_4", nombre: "Manantial", material: Agua, pasiva: CuraPorRonda(12), obra: [CurarAliado(100)]),
+  (id: "nucleo_aire_2", nombre: "Soplo Constante", material: Aire, pasiva: Veloz(10), obra: [Estado(Oculto, 2, Propio), Estado(Pulido, 1, Propio)]),
+  (id: "nucleo_aire_3", nombre: "Ojo del Huracán", material: Aire, pasiva: PrimerGolpe(12), obra: [Estado(Aturdido, 2, Blanco)]),
+  (id: "nucleo_aire_4", nombre: "Pluma Heredada", material: Aire, pasiva: Herencia(1), obra: [Robar(2), Energia(1)]),
+  (id: "nucleo_insecto_2", nombre: "Reina Dormida", material: Insecto, pasiva: Costura(15), obra: [CurarAliado(60), Robar(1)]),
+  (id: "nucleo_insecto_3", nombre: "Veneno Viejo", material: Insecto, pasiva: Espinas(12), obra: [Estado(Deshilachado, 4, Blanco)]),
+  (id: "nucleo_insecto_4", nombre: "Crisálida", material: Insecto, pasiva: Furia(20), obra: [Curar(60), Estado(Animado, 3, Propio)]),
+  (id: "nucleo_planta_2", nombre: "Savia Espesa", material: Planta, pasiva: Firmeza(20), obra: [Curar(100)]),
+  (id: "nucleo_planta_3", nombre: "Raíz Común", material: Planta, pasiva: Relevo(15), obra: [CurarAliado(100)]),
+  (id: "nucleo_planta_4", nombre: "Flor Nocturna", material: Planta, pasiva: Moral(15), obra: [Estado(Aturdido, 1, Blanco), Estado(Deshilachado, 2, Blanco)]),
+]

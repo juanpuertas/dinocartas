@@ -1,0 +1,28 @@
+# Compila la versión de iPhone sin firmar en un Mac de GitHub. Arranca al subir a main, o a mano en Actions > iPhone > Run workflow.
+# El .ipa sale al final de la ejecución, en "Artifacts". Sideloadly o AltStore lo firman con un Apple ID gratuito.
+name: iPhone
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  ipa:
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install -g pnpm@12.3.4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: rustup toolchain install stable --profile minimal && rustup default stable && rustup target add aarch64-apple-ios
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm tauri ios init --ci
+      - run: pnpm tauri icon src-tauri/icons/icon.png
+      - run: pnpm tauri ios build --no-sign --ci --target aarch64
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Patchosaurs-iPhone
+          path: src-tauri/gen/apple/build/**/*.ipa
+          if-no-files-found: error

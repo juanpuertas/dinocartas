@@ -1,0 +1,109 @@
+// Sala 2 de la campaña: gestionar la energía. Los combates van de más fácil a más difícil.
+(
+  id: "maquinas",
+  nombre: "El Cuarto de Máquinas",
+  material: Rayo,
+  pisos: [Combate, Evento, Combate, Combate, Taller, Combate, Elite, Combate, Evento, Combate, Combate, Jefe],
+  intro: [
+    "Todo late. Correas, volantes y pistones empujan una luz que ya no alumbra ningún banco.",
+    "Los relojes de la pared marcan horas distintas, pero todos llevan tres lunas de retraso.",
+    "Alguien ha dejado una nota junto al interruptor: «Si se para la caldera, se paran ellos».",
+  ],
+  ecos: [
+    ("vasija_recompuesta", "Desde arriba llega un canturreo de barro: la Vasija os guarda la escalera."),
+    ("bufanda_en_mano", "La bufanda tira hacia delante, como si reconociera el olor a aceite."),
+    ("ayudo_al_juguete", "En la barandilla hay un botón cosido. Alguien ha pasado antes para señalaros el camino."),
+  ],
+  cierre: "Tras la caldera, una puerta deja pasar un aire tibio que huele a hojas. Es el Invernadero.",
+  combates: [
+    (nombre: "Los Fusibles", texto: "Se funden con facilidad y, con la misma facilidad, los cambian.", bot: Oficial, vida: 80, aspecto: "", reglas: [], equipo: (
+      (nombre: "Plomillo", cuerpo: Rayo, piezas: ("rayo_cabeza_2", "rayo_manos", "rayo_lomo", "rayo_cola_4"), nucleo: "nucleo_rayo"),
+      (nombre: "Filamento", cuerpo: Aire, piezas: ("aire_cabeza", "aire_manos", "aire_lomo_4", "aire_cola"), nucleo: "nucleo_aire"),
+      (nombre: "Casquillo", cuerpo: Rayo, piezas: ("rayo_cabeza_3", "rayo_manos_2", "rayo_lomo_4", "rayo_cola"), nucleo: "nucleo_rayo_4"),
+    )),
+    (nombre: "Turno de Noche", texto: "Nadie les ha dicho que ya pueden irse a casa.", bot: Oficial, vida: 85, aspecto: "", reglas: [], equipo: (
+      (nombre: "Sereno", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos_3", "tierra_lomo", "tierra_cola"), nucleo: "nucleo_tierra"),
+      (nombre: "Linterna", cuerpo: Rayo, piezas: ("rayo_cabeza_2", "rayo_manos_3", "rayo_lomo", "rayo_cola_2"), nucleo: "nucleo_rayo"),
+      (nombre: "Bostezo", cuerpo: Planta, piezas: ("planta_cabeza", "planta_manos", "planta_lomo_4", "planta_cola"), nucleo: "nucleo_planta"),
+    )),
+    (nombre: "Los Engrasadores", texto: "Lo dejan todo reluciente. También el suelo que pisas.", bot: Oficial, vida: 90, aspecto: "", reglas: [], equipo: (
+      (nombre: "Aceitera", cuerpo: Agua, piezas: ("agua_cabeza_4", "agua_manos", "agua_lomo", "agua_cola_3"), nucleo: "nucleo_agua_3"),
+      (nombre: "Trapo", cuerpo: Insecto, piezas: ("insecto_cabeza_3", "insecto_manos_2", "insecto_lomo", "insecto_cola_3"), nucleo: "nucleo_insecto"),
+      (nombre: "Bidón", cuerpo: Tierra, piezas: ("tierra_cabeza_2", "tierra_manos", "tierra_lomo_4", "tierra_cola_3"), nucleo: "nucleo_tierra"),
+    )),
+    (nombre: "Ladrones de Corriente", texto: "Cada chispa que te quitan es una idea menos.", bot: Oficial, vida: 90, aspecto: "", reglas: [], equipo: (
+      (nombre: "Ganzúa", cuerpo: Rayo, piezas: ("rayo_cabeza_3", "rayo_manos_2", "rayo_lomo", "rayo_cola"), nucleo: "nucleo_rayo_4"),
+      (nombre: "Sisa", cuerpo: Insecto, piezas: ("insecto_cabeza_3", "insecto_manos", "insecto_lomo_2", "insecto_cola"), nucleo: "nucleo_insecto_2"),
+      (nombre: "Pinza", cuerpo: Agua, piezas: ("agua_cabeza", "agua_manos_4", "agua_lomo_3", "agua_cola"), nucleo: "nucleo_agua_3"),
+    )),
+    (nombre: "El Enjambre de Tuercas", texto: "Zumban, giran y se enroscan donde no deben.", bot: Oficial, vida: 95, aspecto: "", reglas: [], equipo: (
+      (nombre: "Rosca", cuerpo: Insecto, piezas: ("insecto_cabeza_2", "insecto_manos_4", "insecto_lomo_3", "insecto_cola_4"), nucleo: "nucleo_insecto"),
+      (nombre: "Arandela", cuerpo: Rayo, piezas: ("rayo_cabeza_3", "rayo_manos_3", "rayo_lomo_3", "rayo_cola_4"), nucleo: "nucleo_rayo"),
+      (nombre: "Perno", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_4", "insecto_lomo_4", "insecto_cola"), nucleo: "nucleo_insecto_3"),
+    )),
+    (nombre: "Correas de Transmisión", texto: "Si una tira, tiran las tres.", bot: Oficial, vida: 100, aspecto: "", reglas: [], equipo: (
+      (nombre: "Cincha", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_2", "insecto_lomo_3", "insecto_cola_3"), nucleo: "nucleo_insecto_2"),
+      (nombre: "Volante", cuerpo: Rayo, piezas: ("rayo_cabeza_4", "rayo_manos", "rayo_lomo_3", "rayo_cola_2"), nucleo: "nucleo_rayo_2"),
+      (nombre: "Tensor", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos_4", "tierra_lomo_2", "tierra_cola"), nucleo: "nucleo_tierra_2"),
+    )),
+    (nombre: "Los Condensadores", texto: "Callan, acumulan y lo sueltan todo de golpe.", bot: Oficial, vida: 94, aspecto: "", reglas: [], equipo: (
+      (nombre: "Farad", cuerpo: Rayo, piezas: ("rayo_cabeza_3", "rayo_manos_4", "rayo_lomo_2", "rayo_cola_3"), nucleo: "nucleo_rayo"),
+      (nombre: "Bobinita", cuerpo: Rayo, piezas: ("rayo_cabeza_4", "rayo_manos", "rayo_lomo", "rayo_cola"), nucleo: "nucleo_rayo_3"),
+      (nombre: "Escarcha", cuerpo: Agua, piezas: ("agua_cabeza_3", "agua_manos_3", "agua_lomo", "agua_cola_4"), nucleo: "nucleo_agua_2"),
+    )),
+    (nombre: "Ventilación Averiada", texto: "El conducto escupe aire, plumas y algún que otro diente.", bot: Maestra, vida: 90, aspecto: "", reglas: [], equipo: (
+      (nombre: "Rejilla", cuerpo: Aire, piezas: ("aire_cabeza_3", "aire_manos_4", "aire_lomo_3", "aire_cola_3"), nucleo: "nucleo_aire_2"),
+      (nombre: "Aspa", cuerpo: Aire, piezas: ("aire_cabeza_4", "aire_manos_3", "aire_lomo", "aire_cola_4"), nucleo: "nucleo_aire"),
+      (nombre: "Hollinero", cuerpo: Rayo, piezas: ("rayo_cabeza", "rayo_manos_4", "rayo_lomo_3", "rayo_cola"), nucleo: "nucleo_rayo"),
+    )),
+    (nombre: "Guardia de la Caldera", texto: "Llevan el mismo mandil. El mandil lleva el nombre de Don Remache.", bot: Maestra, vida: 86, aspecto: "", reglas: [], equipo: (
+      (nombre: "Tenaza", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos_2", "tierra_lomo_2", "tierra_cola_3"), nucleo: "nucleo_tierra_3"),
+      (nombre: "Soplete", cuerpo: Rayo, piezas: ("rayo_cabeza_2", "rayo_manos_4", "rayo_lomo_2", "rayo_cola_3"), nucleo: "nucleo_rayo_3"),
+      (nombre: "Manómetro", cuerpo: Agua, piezas: ("agua_cabeza_2", "agua_manos_2", "agua_lomo_2", "agua_cola"), nucleo: "nucleo_agua_4"),
+    )),
+  ],
+  elites: [
+    (nombre: "La Dinamo Loca", texto: "El aire chisporrotea: quien termine la ronda con más de 3 de energía guardada recibe una descarga.", bot: Oficial, vida: 110, aspecto: "", reglas: [Sobrecarga(limite: 3, dano: 55)], equipo: (
+      (nombre: "Dinamo Loca", cuerpo: Rayo, piezas: ("rayo_cabeza_3", "rayo_manos_4", "rayo_lomo_2", "rayo_cola"), nucleo: "nucleo_rayo"),
+      (nombre: "Escobilla", cuerpo: Insecto, piezas: ("insecto_cabeza_2", "insecto_manos", "insecto_lomo_3", "insecto_cola"), nucleo: "nucleo_insecto_4"),
+      (nombre: "Chisporro", cuerpo: Rayo, piezas: ("rayo_cabeza_4", "rayo_manos_3", "rayo_lomo", "rayo_cola_3"), nucleo: "nucleo_rayo_3"),
+    )),
+    (nombre: "El Relevo Fantasma", texto: "Cada tres rondas se va la luz y los dos equipos pierden 2 de energía.", bot: Maestra, vida: 100, aspecto: "", reglas: [Apagon(cada: 3, energia: 2)], equipo: (
+      (nombre: "Interruptor", cuerpo: Aire, piezas: ("aire_cabeza", "aire_manos_2", "aire_lomo_3", "aire_cola_2"), nucleo: "nucleo_aire_3"),
+      (nombre: "Penumbra", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_3", "insecto_lomo_2", "insecto_cola"), nucleo: "nucleo_insecto_3"),
+      (nombre: "Contador", cuerpo: Tierra, piezas: ("tierra_cabeza_3", "tierra_manos_4", "tierra_lomo", "tierra_cola_2"), nucleo: "nucleo_tierra_4"),
+    )),
+  ],
+  jefe:
+    (nombre: "Don Remache", texto: "Su presión sube cada ronda. A la tercera, suelta vapor sobre todo tu equipo. Si terminas la ronda con 2 de energía, abres la válvula: la gastas y la presión no sube.", bot: Maestra, vida: 106, aspecto: "remache", reglas: [Presion(tope: 3, dano: 75, valvula: 2)], equipo: (
+      (nombre: "Don Remache", cuerpo: Rayo, piezas: ("rayo_cabeza", "rayo_manos_4", "rayo_lomo_2", "rayo_cola"), nucleo: "nucleo_rayo"),
+      (nombre: "Tuercebotas", cuerpo: Tierra, piezas: ("tierra_cabeza_3", "tierra_manos", "tierra_lomo_3", "tierra_cola_3"), nucleo: "nucleo_tierra"),
+      (nombre: "Carbonilla", cuerpo: Rayo, piezas: ("rayo_cabeza_2", "rayo_manos_2", "rayo_lomo_3", "rayo_cola_2"), nucleo: "nucleo_rayo_4"),
+    )),
+  eventos: [
+    (titulo: "La máquina de café", texto: "Lleva meses preparando la misma taza. Huele a tostado y a tornillo.", opciones: [
+      (texto: "Compartirla", efectos: [Curar(40)], resultado: "Amarga, caliente y justo lo que hacía falta."),
+      (texto: "Bebérsela de un trago", efectos: [Vida(25), Herir(10)], resultado: "Os tiemblan las patas, pero ahora nada os tumba."),
+    ]),
+    (titulo: "Un cable suelto", texto: "Baila por el suelo soltando chispas. Al otro lado hay un armario entreabierto.", opciones: [
+      (texto: "Saltar por encima", efectos: [Herir(20), Pieza], resultado: "Un calambre, un chillido y una pieza nueva."),
+      (texto: "Buscar el enchufe", efectos: [Curar(15), Decision("apago_el_cable")], resultado: "El cable se desploma, y juraríais que suspira."),
+    ]),
+    (titulo: "La taquilla número siete", texto: "Es la de la Relojera. Dentro hay un mandil, un silbato y una carta sin abrir para Don Remache.", opciones: [
+      (texto: "Guardar la carta para entregársela", efectos: [Curar(20), Decision("carta_de_remache")], resultado: "El sobre pesa más de lo que debería."),
+      (texto: "Llevaros lo que sirva", efectos: [Pieza], resultado: "En el bolsillo del mandil había una pieza envuelta en papel de seda."),
+    ]),
+    (titulo: "El reloj que va bien", texto: "Entre cien relojes parados, uno pequeño da la hora exacta.", opciones: [
+      (texto: "Escuchar su tictac", efectos: [Curar(30)], resultado: "Vuestras costuras se acompasan con él."),
+      (texto: "Darle cuerda a los demás", efectos: [Herir(10), Vida(25), Decision("dio_cuerda")], resultado: "Cuesta lo suyo, pero la sala entera vuelve a sonar."),
+    ]),
+    (titulo: "Un montacargas", texto: "Baja vacío, sube vacío. En la pared pone: «Solo mercancía frágil».", opciones: [
+      (texto: "Subirse", efectos: [Curar(25)], resultado: "Por una vez, alguien os trata con cuidado."),
+      (texto: "Revisar el hueco", efectos: [Herir(15), Pieza], resultado: "Polvo, telarañas y algo que se cayó hace años."),
+    ]),
+  ],
+  final_: (titulo: "La caldera se enfría", texto: "Don Remache se sienta de golpe y el suelo tiembla. «Me pidió que no dejara que se apagara. Que si se apagaba, os apagabais vosotros. Llevo tres lunas sin dormir».", opciones: [
+    (texto: "Quedaros a cargo un rato", efectos: [Curar(100), Decision("remache_descansa")], resultado: "Ronca como un tren de mercancías. Al despertar os abre la puerta del fondo: «Fue a por semillas. Dijo que el hilo ya no bastaba»."),
+    (texto: "Pedirle una pieza de la caldera", efectos: [Curar(100), Vida(30), Decision("pieza_de_caldera")], resultado: "La arranca sin dudar. «Llevadla. Ella bajó al Invernadero, y allí siempre hace frío»."),
+  ]),
+)

@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = ["crates/core", "crates/content", "crates/ai", "crates/sim", "crates/net", "crates/campana", "crates/granja", "src-tauri"]
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = "1"
+ron = "0.8"
+remiendos-core = { path = "crates/core" }
+remiendos-content = { path = "crates/content" }
+remiendos-ai = { path = "crates/ai" }
+remiendos-campana = { path = "crates/campana" }
+remiendos-granja = { path = "crates/granja" }
+remiendos-net = { path = "crates/net" }
+remiendos-sim = { path = "crates/sim" }
+
+# El motor simula miles de combates: compensa optimizarlo también en desarrollo.
+[profile.dev]
+opt-level = 1

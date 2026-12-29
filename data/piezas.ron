@@ -1,0 +1,147 @@
+// Las 132 cartas de `inspiracion/Nuevas_cartas.xlsx`. El número del final es su ID en esa hoja.
+// Por elemento: 6 de Cabeza, 4 de Manos (Boca en la hoja), 6 de Lomo y 6 de Cola. El texto se genera desde los efectos.
+[
+  // --- Tierra ---
+  (id: "tierra_cabeza", nombre: "Corona de Cuarzo", material: Tierra, hueco: Cabeza, accion: Distancia, coste: 1, ataque: 80, escudo: 40, apunta: Frente, efectos: [Reflejar(Distancia, 50)]), // 76
+  (id: "tierra_cabeza_2", nombre: "Casco de Pizarra", material: Tierra, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 90, escudo: 30, apunta: Frente, efectos: [PorCadaGolpe(Escudo(20))]), // 78
+  (id: "tierra_cabeza_3", nombre: "Embestida de Roca", material: Tierra, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 110, escudo: 50, apunta: Frente, familia: "Embestida", efectos: [MasDanoSi(CadenaFamilia, 20)]), // 74
+  (id: "tierra_cabeza_4", nombre: "Montón Apestoso", material: Tierra, hueco: Cabeza, accion: Distancia, coste: 1, ataque: 30, escudo: 100, apunta: Frente, efectos: [Estado(Apestado, 1, Blanco)]), // 73
+  (id: "tierra_cabeza_5", nombre: "Cuernos Emboscados", material: Tierra, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 90, escudo: 60, apunta: Frente, efectos: [MasDanoSi(BlancoMasRapido, 30)]), // 75
+  (id: "tierra_cabeza_6", nombre: "Colmillo de Fósil", material: Tierra, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 100, escudo: 40, apunta: Frente, efectos: [Estado(Empapado, 3, Blanco)]), // 77
+  (id: "tierra_manos", nombre: "Túnel Subterráneo", material: Tierra, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 20, escudo: 40, apunta: Retaguardia, efectos: []), // 79
+  (id: "tierra_manos_2", nombre: "Martillo de Cantera", material: Tierra, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 75, escudo: 50, apunta: Frente, efectos: [Si(Combo(2), Estado(Aturdido, 1, Blanco))]), // 82
+  (id: "tierra_manos_3", nombre: "Trituradora Sedienta", material: Tierra, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 95, escudo: 55, apunta: Frente, efectos: [Si(BlancoEs([Agua]), CurarPorDano)]), // 81
+  (id: "tierra_manos_4", nombre: "Guantes de Gravilla", material: Tierra, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 85, escudo: 30, apunta: Frente, efectos: [Si(BlancoMasRapido, Energia(1))]), // 80
+  (id: "tierra_lomo", nombre: "Caparazón Compartido", material: Tierra, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 10, escudo: 135, apunta: Frente, efectos: [EscudoVecinos(15)]), // 71
+  (id: "tierra_lomo_2", nombre: "Coraza Quebrada", material: Tierra, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 80, escudo: 80, apunta: Frente, efectos: [AlRomper(Robar(1))]), // 67
+  (id: "tierra_lomo_3", nombre: "Lluvia de Espolones", material: Tierra, hueco: Lomo, accion: Distancia, coste: 1, ataque: 80, escudo: 50, apunta: Frente, efectos: [ApuntaSi(Combo(2), MenosEscudo)]), // 68
+  (id: "tierra_lomo_4", nombre: "Zarpazo de Duna", material: Tierra, hueco: Lomo, accion: Distancia, coste: 1, ataque: 90, escudo: 60, apunta: Frente, efectos: [Estado(Empapado, 3, Blanco)]), // 72
+  (id: "tierra_lomo_5", nombre: "Espinas con Raíz", material: Tierra, hueco: Lomo, accion: Distancia, coste: 0, ataque: 20, escudo: 30, apunta: Frente, efectos: [MasEscudoSi(ComboDe(Planta), 100)]), // 69
+  (id: "tierra_lomo_6", nombre: "Baluarte Estrellado", material: Tierra, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 20, escudo: 80, apunta: Frente, efectos: [Reflejar(Cuerpo, 40)]), // 70
+  (id: "tierra_cola", nombre: "Maza Paciente", material: Tierra, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 80, escudo: 40, apunta: Frente, efectos: [MasDanoSi(TrasRonda(4), 50)]), // 85
+  (id: "tierra_cola_2", nombre: "Avalancha Codiciosa", material: Tierra, hueco: Cola, accion: Distancia, coste: 1, ataque: 90, escudo: 60, apunta: Frente, efectos: [Si(BlancoConPositivo, Energia(1))]), // 84
+  (id: "tierra_cola_3", nombre: "Cortina de Polvo", material: Tierra, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 90, escudo: 10, apunta: Frente, efectos: [Resguardo(15)]), // 83
+  (id: "tierra_cola_4", nombre: "Pedrada Ponzoñosa", material: Tierra, hueco: Cola, accion: Distancia, coste: 0, ataque: 20, escudo: 30, apunta: Frente, efectos: [Estado(Envenenado, 1, Blanco)]), // 88
+  (id: "tierra_cola_5", nombre: "Vasija Blindada", material: Tierra, hueco: Cola, accion: Distancia, coste: 1, ataque: 80, escudo: 20, apunta: Frente, efectos: [Contencion]), // 86
+  (id: "tierra_cola_6", nombre: "Cola de Escorpión", material: Tierra, hueco: Cola, accion: Distancia, coste: 1, ataque: 100, escudo: 30, apunta: Frente, efectos: [Estado(Envenenado, 2, Blanco)]), // 87
+
+  // --- Rayo ---
+  (id: "rayo_cabeza", nombre: "Cresta Relámpago", material: Rayo, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 100, escudo: 50, apunta: Frente, efectos: [Estado(Ligero, 3, Propio)]), // 34
+  (id: "rayo_cabeza_2", nombre: "Bombilla Eureka", material: Rayo, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 70, escudo: 20, apunta: Frente, efectos: [EnergiaPorCritico(1)]), // 30
+  (id: "rayo_cabeza_3", nombre: "Bobina en Cadena", material: Rayo, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 65, escudo: 85, apunta: Frente, efectos: [MasEscudoSi(Cadena, 20)]), // 31
+  (id: "rayo_cabeza_4", nombre: "Rayos Gemelos", material: Rayo, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 130, escudo: 20, apunta: Frente, efectos: [DanoCritico(250)]), // 33
+  (id: "rayo_cabeza_5", nombre: "Rama Electrizada", material: Rayo, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 125, escudo: 25, apunta: Frente, efectos: [MasCriticoSi(ComboDe(Planta), 20)]), // 29
+  (id: "rayo_cabeza_6", nombre: "Piruleta Eléctrica", material: Rayo, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 125, escudo: 20, apunta: Frente, efectos: [MasDanoPorAliado(Insecto, 10)]), // 32
+  (id: "rayo_manos", nombre: "Puño en Alto", material: Rayo, hueco: Manos, accion: Apoyo, coste: 0, ataque: 0, escudo: 30, apunta: Frente, efectos: [Estado(Animado, 4, Propio)]), // 38
+  (id: "rayo_manos_2", nombre: "Imán Cortacorriente", material: Rayo, hueco: Manos, accion: Distancia, coste: 1, ataque: 80, escudo: 40, apunta: Frente, efectos: [QuitarEnergia(1)]), // 36
+  (id: "rayo_manos_3", nombre: "Sentencia Estática", material: Rayo, hueco: Manos, accion: Distancia, coste: 1, ataque: 100, escudo: 30, apunta: Frente, efectos: [Si(YoConVida(30), Estado(Marcado, 1, Blanco))]), // 37
+  (id: "rayo_manos_4", nombre: "Taladro a Rosca", material: Rayo, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 105, escudo: 40, apunta: Frente, familia: "Tuerca", efectos: [MasDanoSi(ComboFamilia, 20)]), // 35
+  (id: "rayo_lomo", nombre: "Descarga Triple", material: Rayo, hueco: Lomo, accion: Distancia, coste: 1, ataque: 40, escudo: 30, apunta: Frente, efectos: [Golpes(3)]), // 28
+  (id: "rayo_lomo_2", nombre: "Pararrayos Heroico", material: Rayo, hueco: Lomo, accion: Cuerpo, coste: 0, ataque: 60, escudo: 0, apunta: Frente, efectos: [Si(BlancoEs([Agua, Aire]), Robar(1))]), // 24
+  (id: "rayo_lomo_3", nombre: "Motor de Emergencia", material: Rayo, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 115, escudo: 35, apunta: Frente, efectos: [PrimeroSi(YoEnLastStand)]), // 25
+  (id: "rayo_lomo_4", nombre: "Última Tormenta", material: Rayo, hueco: Lomo, accion: Distancia, coste: 1, ataque: 125, escudo: 25, apunta: Frente, efectos: [MasDanoSi(YoEnLastStand, 50)]), // 26
+  (id: "rayo_lomo_5", nombre: "Filo Solitario", material: Rayo, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 75, escudo: 0, apunta: Frente, efectos: [Si(Combo(2), CriticoSeguro)]), // 23
+  (id: "rayo_lomo_6", nombre: "Blindaje de Cobre", material: Rayo, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 50, escudo: 100, apunta: Frente, efectos: [Si(BlancoEs([Planta]), EscudoPorDano)]), // 27
+  (id: "rayo_cola", nombre: "Chispa Madrugadora", material: Rayo, hueco: Cola, accion: Distancia, coste: 1, ataque: 120, escudo: 30, apunta: Frente, efectos: [Si(ActuaPrimero, Robar(1))]), // 42
+  (id: "rayo_cola_2", nombre: "Enchufe Ladrón", material: Rayo, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 80, escudo: 10, apunta: Frente, efectos: [Si(Combo(1), RobarEnergia(1))]), // 40
+  (id: "rayo_cola_3", nombre: "Aullido Magnético", material: Rayo, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 120, escudo: 30, apunta: Frente, efectos: [Si(YoEnLastStand, EstadoEquipo(Animado, 2))]), // 41
+  (id: "rayo_cola_4", nombre: "Ruedecilla Saltarina", material: Rayo, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 40, escudo: 20, apunta: Segundo, efectos: []), // 44
+  (id: "rayo_cola_5", nombre: "Tuerca Voladora", material: Rayo, hueco: Cola, accion: Distancia, coste: 1, ataque: 105, escudo: 40, apunta: Frente, familia: "Tuerca", efectos: [MasDanoSi(ComboFamilia, 20)]), // 43
+  (id: "rayo_cola_6", nombre: "Luna de Bolsillo", material: Rayo, hueco: Cola, accion: Distancia, coste: 0, ataque: 0, escudo: 0, apunta: Frente, efectos: [Energia(1)]), // 39
+
+  // --- Agua ---
+  (id: "agua_cabeza", nombre: "Ola Definitiva", material: Agua, hueco: Cabeza, accion: Distancia, coste: 1, ataque: 120, escudo: 30, apunta: Frente, efectos: [AcabarLastStand(Blanco)]), // 121
+  (id: "agua_cabeza_2", nombre: "Caracola al Acecho", material: Agua, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 100, escudo: 50, apunta: Frente, efectos: [MasDanoSi(BlancoInactivo, 30)]), // 117
+  (id: "agua_cabeza_3", nombre: "Colmillo Abisal", material: Agua, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 110, escudo: 40, apunta: Frente, efectos: [Si(BlancoEs([Rayo, Insecto]), Estado(Fortalecido, 1, Propio))]), // 119
+  (id: "agua_cabeza_4", nombre: "Surtidor Protector", material: Agua, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 50, escudo: 80, apunta: Frente, efectos: [MasEscudo(30)]), // 118
+  (id: "agua_cabeza_5", nombre: "Corona de Anémona", material: Agua, hueco: Cabeza, accion: Distancia, coste: 1, ataque: 80, escudo: 35, apunta: Frente, familia: "Anémona", efectos: [CurarPorFamilia(50)]), // 120
+  (id: "agua_cabeza_6", nombre: "Estrella Fugaz de Mar", material: Agua, hueco: Cabeza, accion: Distancia, coste: 1, ataque: 115, escudo: 10, apunta: Frente, efectos: [SinLastStand]), // 122
+  (id: "agua_manos", nombre: "Garras de Piraña", material: Agua, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 120, escudo: 30, apunta: Frente, efectos: [ApuntaSi(YoHerido, MasHerido)]), // 126
+  (id: "agua_manos_2", nombre: "Anzuelo de Corriente", material: Agua, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 105, escudo: 20, apunta: Frente, efectos: [Si(BlancoEs([Planta, Tierra]), Estado(Fortalecido, 1, Propio))]), // 125
+  (id: "agua_manos_3", nombre: "Burbuja Furiosa", material: Agua, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 110, escudo: 40, apunta: Frente, efectos: [MasDanoSi(YoHerido, 20)]), // 123
+  (id: "agua_manos_4", nombre: "Succión Hidráulica", material: Agua, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 80, escudo: 30, apunta: Frente, efectos: [CurarPorDano]), // 124
+  (id: "agua_lomo", nombre: "Escape Acuático", material: Agua, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 105, escudo: 20, apunta: Frente, efectos: [AlRecibir([], Estado(Ligero, 3, Propio))]), // 113
+  (id: "agua_lomo_2", nombre: "Refugio de Conchas", material: Agua, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 0, escudo: 115, apunta: Frente, efectos: [SinCriticos]), // 111
+  (id: "agua_lomo_3", nombre: "Fuente Quebrada", material: Agua, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 60, escudo: 90, apunta: Frente, efectos: [AlRomper(Estado(Fortalecido, 1, Propio))]), // 114
+  (id: "agua_lomo_4", nombre: "Diluvio Final", material: Agua, hueco: Lomo, accion: Distancia, coste: 1, ataque: 120, escudo: 30, apunta: Frente, efectos: [Si(BlancoEnLastStand, Robar(1))]), // 112
+  (id: "agua_lomo_5", nombre: "Jardín de Anémonas", material: Agua, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 80, escudo: 35, apunta: Frente, familia: "Anémona", efectos: [CurarPorFamilia(50)]), // 115
+  (id: "agua_lomo_6", nombre: "Aletas Espinosas", material: Agua, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 100, escudo: 20, apunta: Frente, efectos: [ApuntaSi(Combo(2), Inactivo)]), // 116
+  (id: "agua_cola", nombre: "Coletazo de Corriente", material: Agua, hueco: Cola, accion: Cuerpo, coste: 0, ataque: 20, escudo: 0, apunta: Frente, efectos: [Si(Combo(1), Energia(1))]), // 128
+  (id: "agua_cola_2", nombre: "Remo a Contracorriente", material: Agua, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 110, escudo: 30, apunta: Frente, efectos: [Si(ComboDe(Agua), Estado(Ligero, 3, Propio))]), // 127
+  (id: "agua_cola_3", nombre: "Torbellino Súbito", material: Agua, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 100, escudo: 40, apunta: Frente, efectos: [MasDanoSi(ActuaPrimero, 20)]), // 131
+  (id: "agua_cola_4", nombre: "Ancla Lejana", material: Agua, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 30, escudo: 30, apunta: Retaguardia, efectos: []), // 132
+  (id: "agua_cola_5", nombre: "Tinta Maldita", material: Agua, hueco: Cola, accion: Distancia, coste: 1, ataque: 110, escudo: 40, apunta: Frente, efectos: [Estado(Maldito, 2, Blanco)]), // 129
+  (id: "agua_cola_6", nombre: "Esfera Glacial", material: Agua, hueco: Cola, accion: Distancia, coste: 1, ataque: 120, escudo: 30, apunta: Frente, efectos: [Estado(Helado, 2, Blanco)]), // 130
+
+  // --- Aire ---
+  (id: "aire_cabeza", nombre: "Penacho Esquivo", material: Aire, hueco: Cabeza, accion: Distancia, coste: 1, ataque: 50, escudo: 10, apunta: Segundo, efectos: []), // 11
+  (id: "aire_cabeza_2", nombre: "Molinillo en Bandada", material: Aire, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 120, escudo: 30, apunta: Frente, familia: "Molinillo", efectos: [MasDanoSi(CadenaFamilia, 20)]), // 9
+  (id: "aire_cabeza_3", nombre: "Embestida Emplumada", material: Aire, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 110, escudo: 50, apunta: Frente, familia: "Embestida", efectos: [MasDanoSi(CadenaFamilia, 20)]), // 12
+  (id: "aire_cabeza_4", nombre: "Silbato de Aliento", material: Aire, hueco: Cabeza, accion: Apoyo, coste: 0, ataque: 0, escudo: 40, apunta: Frente, efectos: [Estado(Fortalecido, 1, Propio)]), // 8
+  (id: "aire_cabeza_5", nombre: "Cascarón Explosivo", material: Aire, hueco: Cabeza, accion: Distancia, coste: 1, ataque: 120, escudo: 0, apunta: Frente, efectos: [Estado(Provocar, 2, Propio)]), // 7
+  (id: "aire_cabeza_6", nombre: "Visera de Halcón", material: Aire, hueco: Cabeza, accion: Distancia, coste: 1, ataque: 130, escudo: 0, apunta: Frente, efectos: [Estado(Mareado, 2, Blanco)]), // 10
+  (id: "aire_manos", nombre: "Pluma de la Paz", material: Aire, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 120, escudo: 30, apunta: Frente, efectos: [Estado(Oxidado, 2, Blanco)]), // 14
+  (id: "aire_manos_2", nombre: "Nana del Abanico", material: Aire, hueco: Manos, accion: Distancia, coste: 1, ataque: 60, escudo: 0, apunta: Frente, efectos: [IgnoraEscudo, Estado(Dormido, 1, Blanco)]), // 13
+  (id: "aire_manos_3", nombre: "Caza Aérea", material: Aire, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 25, escudo: 0, apunta: MasRapido, efectos: []), // 16
+  (id: "aire_manos_4", nombre: "Pico Insectívoro", material: Aire, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 110, escudo: 40, apunta: Frente, efectos: [ApuntaSi(YoHerido, De(Insecto))]), // 15
+  (id: "aire_lomo", nombre: "Nube Rompecorazones", material: Aire, hueco: Lomo, accion: Distancia, coste: 1, ataque: 120, escudo: 20, apunta: Frente, efectos: [Estado(Desanimado, 2, Blanco)]), // 2
+  (id: "aire_lomo_2", nombre: "Ráfaga de Plumas", material: Aire, hueco: Lomo, accion: Distancia, coste: 0, ataque: 35, escudo: 10, apunta: Frente, efectos: [Si(YoConNegativo, Golpes(2))]), // 6
+  (id: "aire_lomo_3", nombre: "Reventón de Globo", material: Aire, hueco: Lomo, accion: Distancia, coste: 0, ataque: 40, escudo: 0, apunta: Frente, efectos: [Estado(Asustado, 1, Blanco), Si(YoGolpeado, Estado(Asustado, 1, Propio))]), // 1
+  (id: "aire_lomo_4", nombre: "Planeador Cazador", material: Aire, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 130, escudo: 0, apunta: Frente, efectos: [ApuntaSi(YoHerido, De(Agua))]), // 5
+  (id: "aire_lomo_5", nombre: "Alas de Mal Agüero", material: Aire, hueco: Lomo, accion: Distancia, coste: 1, ataque: 110, escudo: 30, apunta: Frente, efectos: [Estado(Maldito, 2, Blanco)]), // 3
+  (id: "aire_lomo_6", nombre: "Correo con Sorpresa", material: Aire, hueco: Lomo, accion: Distancia, coste: 1, ataque: 120, escudo: 10, apunta: Frente, efectos: [PasarNegativos]), // 4
+  (id: "aire_cola", nombre: "Cometa Madrugadora", material: Aire, hueco: Cola, accion: Distancia, coste: 1, ataque: 110, escudo: 20, apunta: Frente, efectos: [MasDanoSi(ActuaPrimero, 20)]), // 17
+  (id: "aire_cola_2", nombre: "La Última Pluma", material: Aire, hueco: Cola, accion: Distancia, coste: 1, ataque: 140, escudo: 10, apunta: Frente, efectos: [Estado(Oxidado, 2, Propio)]), // 19
+  (id: "aire_cola_3", nombre: "Tornado Temerario", material: Aire, hueco: Cola, accion: Distancia, coste: 0, ataque: 110, escudo: 0, apunta: Frente, efectos: [DanoPropio(30)]), // 22
+  (id: "aire_cola_4", nombre: "Veleta del Norte", material: Aire, hueco: Cola, accion: Distancia, coste: 1, ataque: 120, escudo: 30, apunta: Frente, efectos: [Estado(Helado, 2, Blanco)]), // 21
+  (id: "aire_cola_5", nombre: "Abanico Remendado", material: Aire, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 40, escudo: 90, apunta: Frente, efectos: [MasEscudoPorNegativo(20)]), // 18
+  (id: "aire_cola_6", nombre: "Nubarrón Mullido", material: Aire, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 100, escudo: 50, apunta: SinLastStand, efectos: []), // 20
+
+  // --- Insecto ---
+  (id: "insecto_cabeza", nombre: "Antenas en Sintonía", material: Insecto, hueco: Cabeza, accion: Distancia, coste: 1, ataque: 80, escudo: 50, apunta: Frente, familia: "Antena", efectos: [Si(CadenaFamilia, RobarEnergia(1))]), // 53
+  (id: "insecto_cabeza_2", nombre: "Mirada Compuesta", material: Insecto, hueco: Cabeza, accion: Distancia, coste: 1, ataque: 80, escudo: 50, apunta: Frente, efectos: [Descartar(1)]), // 54
+  (id: "insecto_cabeza_3", nombre: "Baba Lenta", material: Insecto, hueco: Cabeza, accion: Cuerpo, coste: 0, ataque: 30, escudo: 0, apunta: Frente, efectos: [Estado(Empapado, 3, Blanco)]), // 51
+  (id: "insecto_cabeza_4", nombre: "Tenaza Abrescudos", material: Insecto, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 110, escudo: 30, apunta: Frente, efectos: [MasDanoSi(BlancoConEscudo, 30)]), // 55
+  (id: "insecto_cabeza_5", nombre: "Orugas Sorpresa", material: Insecto, hueco: Cabeza, accion: Distancia, coste: 1, ataque: 100, escudo: 50, apunta: Frente, efectos: [Si(BlancoConEscudo, Estado(Asustado, 1, Blanco))]), // 52
+  (id: "insecto_cabeza_6", nombre: "Disfraz de Hoja", material: Insecto, hueco: Cabeza, accion: Cuerpo, coste: 0, ataque: 20, escudo: 20, apunta: Frente, efectos: [Si(ComboDe(Planta), Energia(1))]), // 56
+  (id: "insecto_manos", nombre: "Fauces Rateras", material: Insecto, hueco: Manos, accion: Cuerpo, coste: 0, ataque: 20, escudo: 0, apunta: Frente, efectos: [Descartar(1)]), // 58
+  (id: "insecto_manos_2", nombre: "Patas Inquietas", material: Insecto, hueco: Manos, accion: Cuerpo, coste: 0, ataque: 30, escudo: 0, apunta: Frente, efectos: [MasDanoSi(Combo(1), 100)]), // 60
+  (id: "insecto_manos_3", nombre: "Guadañas del Terror", material: Insecto, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 120, escudo: 30, apunta: Frente, efectos: [Si(Cadena, Estado(Asustado, 2, Blanco))]), // 59
+  (id: "insecto_manos_4", nombre: "Enjambre Sediento", material: Insecto, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 70, escudo: 40, apunta: Frente, efectos: [CurarPorDano]), // 57
+  (id: "insecto_lomo", nombre: "Mal de Mariquita", material: Insecto, hueco: Lomo, accion: Distancia, coste: 1, ataque: 100, escudo: 40, apunta: Frente, efectos: [Estado(Reseco, 2, Blanco)]), // 49
+  (id: "insecto_lomo_2", nombre: "Alas de Vitral", material: Insecto, hueco: Lomo, accion: Distancia, coste: 0, ataque: 10, escudo: 30, apunta: Frente, efectos: [Estado(Quebradizo, 2, Blanco)]), // 50
+  (id: "insecto_lomo_3", nombre: "Capullo Pegajoso", material: Insecto, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 40, escudo: 60, apunta: Frente, efectos: [AlRomper(Estado(Aturdido, 1, Blanco))]), // 45
+  (id: "insecto_lomo_4", nombre: "Púas de Oruga", material: Insecto, hueco: Lomo, accion: Distancia, coste: 1, ataque: 90, escudo: 50, apunta: Frente, efectos: [Si(Cadena, Estado(Envenenado, 2, Blanco))]), // 46
+  (id: "insecto_lomo_5", nombre: "Zumbido Molesto", material: Insecto, hueco: Lomo, accion: Distancia, coste: 1, ataque: 100, escudo: 40, apunta: Frente, efectos: [Estado(Oxidado, 2, Blanco)]), // 47
+  (id: "insecto_lomo_6", nombre: "Matamoscas", material: Insecto, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 110, escudo: 50, apunta: Frente, efectos: [MasDanoSi(BlancoEs([Insecto]), 50)]), // 48
+  (id: "insecto_cola", nombre: "Reacción Alérgica", material: Insecto, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 105, escudo: 30, apunta: Frente, efectos: [MasDanoSi(BlancoConNegativo, 30)]), // 66
+  (id: "insecto_cola_2", nombre: "Farol Cebo", material: Insecto, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 60, escudo: 80, apunta: Frente, efectos: [AlRecibir([Agua, Aire], Estado(Aturdido, 1, Blanco))]), // 63
+  (id: "insecto_cola_3", nombre: "Hilo Adormecedor", material: Insecto, hueco: Cola, accion: Distancia, coste: 1, ataque: 30, escudo: 40, apunta: Frente, efectos: [Estado(Entumecido, 2, Blanco)]), // 64
+  (id: "insecto_cola_4", nombre: "Peste Rayada", material: Insecto, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 30, escudo: 100, apunta: Frente, efectos: [Estado(Apestado, 1, Blanco)]), // 61
+  (id: "insecto_cola_5", nombre: "Aguijones Gemelos", material: Insecto, hueco: Cola, accion: Distancia, coste: 0, ataque: 40, escudo: 0, apunta: Frente, efectos: [Si(Combo(1), Golpes(2))]), // 62
+  (id: "insecto_cola_6", nombre: "Pupa Explosiva", material: Insecto, hueco: Cola, accion: Cuerpo, coste: 0, ataque: 60, escudo: 0, apunta: Frente, efectos: [MasDanoSi(YoEnLastStand, 100), Si(YoEnLastStand, AcabarLastStand(Propio))]), // 65
+
+  // --- Planta ---
+  (id: "planta_cabeza", nombre: "Semillero Certero", material: Planta, hueco: Cabeza, accion: Distancia, coste: 1, ataque: 30, escudo: 50, apunta: MasRapido, efectos: []), // 100
+  (id: "planta_cabeza_2", nombre: "Aroma Curativo", material: Planta, hueco: Cabeza, accion: Apoyo, coste: 0, ataque: 0, escudo: 50, apunta: Frente, efectos: [Curar(120)]), // 97
+  (id: "planta_cabeza_3", nombre: "Piña Testaruda", material: Planta, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 105, escudo: 40, apunta: Frente, efectos: [MasDanoSi(EscudoRoto, 20)]), // 96
+  (id: "planta_cabeza_4", nombre: "Espina Paciente", material: Planta, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 115, escudo: 20, apunta: Frente, efectos: [MasDanoSi(ActuaUltimo, 20)]), // 99
+  (id: "planta_cabeza_5", nombre: "Bosque de Bambú", material: Planta, hueco: Cabeza, accion: Cuerpo, coste: 1, ataque: 80, escudo: 70, apunta: Frente, efectos: [MasDanoSi(Cadena, 20)]), // 95
+  (id: "planta_cabeza_6", nombre: "Fresón Festivo", material: Planta, hueco: Cabeza, accion: Apoyo, coste: 2, ataque: 0, escudo: 0, apunta: Frente, efectos: [CurarDelante(270)]), // 98
+  (id: "planta_manos", nombre: "Raíz Hambrienta", material: Planta, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 60, escudo: 60, apunta: Frente, efectos: [CurarPorDano]), // 102
+  (id: "planta_manos_2", nombre: "Enredadera Ladrona", material: Planta, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 30, escudo: 30, apunta: Frente, efectos: [Si(Combo(1), RobarEnergia(1))]), // 101
+  (id: "planta_manos_3", nombre: "Caldo de Calabaza", material: Planta, hueco: Manos, accion: Apoyo, coste: 1, ataque: 0, escudo: 40, apunta: Frente, efectos: [CurarDelante(190)]), // 104
+  (id: "planta_manos_4", nombre: "Mordisco Herbívoro", material: Planta, hueco: Manos, accion: Cuerpo, coste: 1, ataque: 75, escudo: 75, apunta: Frente, efectos: [Si(BlancoEs([Planta]), CurarPorDano)]), // 103
+  (id: "planta_lomo", nombre: "Manto de Menta", material: Planta, hueco: Lomo, accion: Apoyo, coste: 0, ataque: 0, escudo: 50, apunta: Frente, efectos: [LimpiarVecinos]), // 93
+  (id: "planta_lomo_2", nombre: "Corteza Dura", material: Planta, hueco: Lomo, accion: Cuerpo, coste: 1, ataque: 0, escudo: 115, apunta: Frente, efectos: [RobarSiAguanta(1)]), // 94
+  (id: "planta_lomo_3", nombre: "Lianas Purificantes", material: Planta, hueco: Lomo, accion: Apoyo, coste: 0, ataque: 0, escudo: 50, apunta: Frente, efectos: [Limpiar]), // 91
+  (id: "planta_lomo_4", nombre: "Setas Curativas", material: Planta, hueco: Lomo, accion: Apoyo, coste: 0, ataque: 0, escudo: 40, apunta: Frente, efectos: [Curar(120)]), // 90
+  (id: "planta_lomo_5", nombre: "Regadera Generosa", material: Planta, hueco: Lomo, accion: Distancia, coste: 1, ataque: 45, escudo: 80, apunta: Frente, efectos: [AlRecibir([Agua], Energia(1))]), // 92
+  (id: "planta_lomo_6", nombre: "Nabo Cohete", material: Planta, hueco: Lomo, accion: Distancia, coste: 1, ataque: 60, escudo: 80, apunta: Frente, efectos: [ApuntaSi(Combo(2), De(Aire))]), // 89
+  (id: "planta_cola", nombre: "Brote Energético", material: Planta, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 70, escudo: 40, apunta: Frente, efectos: [AlRomper(Energia(1))]), // 105
+  (id: "planta_cola_2", nombre: "Hiedra Amordazante", material: Planta, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 90, escudo: 50, apunta: Frente, efectos: [Estado(Enredado, 2, Blanco)]), // 110
+  (id: "planta_cola_3", nombre: "Polen Tóxico", material: Planta, hueco: Cola, accion: Distancia, coste: 1, ataque: 20, escudo: 20, apunta: Frente, efectos: [VenenoPorCarta, PorCadaGolpe(Estado(Envenenado, 1, Blanco))]), // 108
+  (id: "planta_cola_4", nombre: "Tronco Impermeable", material: Planta, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 70, escudo: 80, apunta: Frente, efectos: [EsquivaCartasDe(Agua)]), // 109
+  (id: "planta_cola_5", nombre: "Latigazo de Espadaña", material: Planta, hueco: Cola, accion: Cuerpo, coste: 0, ataque: 20, escudo: 30, apunta: Frente, efectos: [AlRecibir([Rayo, Insecto], Robar(1))]), // 106
+  (id: "planta_cola_6", nombre: "Puerro Cegador", material: Planta, hueco: Cola, accion: Cuerpo, coste: 1, ataque: 60, escudo: 80, apunta: Frente, efectos: [Estado(Cegado, 2, Blanco)]), // 107
+]

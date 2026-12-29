@@ -1,0 +1,85 @@
+:root {
+  --tinta: #3b2618; --texto: #4a2f1c; --apagado: #7a5a3c; --tela: #fff6df; --hueco: #ead2a2; --acento: #e8622c; --vida: #6dbb47;
+  --pergamino: linear-gradient(#fdf0cf, #f3dcae);
+  --Tierra: #e5875c; --Rayo: #fbc637; --Agua: #40b9dc; --Aire: #a294ef; --Insecto: #e07ad2; --Planta: #7cc552;
+  --titular: "Lilita One", "Trebuchet MS", sans-serif; --letra: "Nunito", "Segoe UI", sans-serif;
+  color-scheme: light; font-family: var(--letra); font-weight: 600;
+}
+* { box-sizing: border-box; scrollbar-color: #8a5430 #ead2a2; }
+body { margin: 0; background: #7db36a; color: var(--texto); line-height: 1.35; overflow: hidden; }
+h1, h2, h3 { margin: 0; line-height: 1.1; font-family: var(--titular); font-weight: 400; }
+h1 { font-size: 1.9rem; } h2 { font-size: 1.4rem; } h3 { font-size: 1.12rem; }
+small { color: var(--apagado); font-weight: 700; }
+.icono { display: block; width: 100%; }
+/* Letra blanca con borde oscuro sobre madera, piedra y botones. */
+h1, .letrero, button { color: #fff; -webkit-text-stroke: 5px var(--tinta); paint-order: stroke fill; }
+.panel { background: var(--pergamino); border: 5px solid #8a5430; border-radius: 20px; box-shadow: 0 0 0 3px var(--tinta), inset 0 0 0 2.5px #5b351d, 0 7px 0 2px #0003; padding: .9rem 1.1rem; }
+.letrero { background: linear-gradient(#a0683f, #74472a); border: 3px solid var(--tinta); border-radius: 14px; box-shadow: inset 0 0 0 3px #c58c5a, 0 4px 0 #0003; padding: .35rem 1.6rem .4rem; }
+button { font: 400 1.1rem/1.2 var(--titular); padding: .45rem 1.1rem; border: 3px solid var(--tinta); border-radius: 13px; background: linear-gradient(#ffb63c, #ea7f1b); box-shadow: inset 0 3px 0 #ffffff66, 0 4px 0 #0003; cursor: pointer; align-items: normal; /* los WebView de Android antiguos traen flex-start */ }
+button:hover:not(:disabled) { filter: brightness(1.06); } button:active:not(:disabled) { translate: 0 2px; }
+button.verde { background: linear-gradient(#93d452, #4e9f36); }
+button.suave { background: linear-gradient(#fff3d3, #ecc98c); color: var(--texto); -webkit-text-stroke: 0; }
+button.suave[aria-pressed=true] { background: linear-gradient(#ffb63c, #ea7f1b); color: #fff; -webkit-text-stroke: 5px var(--tinta); } button.suave[aria-pressed=true] small { color: #fff; -webkit-text-stroke: 4px var(--tinta); }
+button.redondo { width: 3.2rem; height: 3.2rem; padding: .55rem; border-radius: 50%; background: linear-gradient(#ef7a5c, #c43f2c); }
+button:disabled { opacity: .6; cursor: default; filter: saturate(.5); }
+select, input { font: 700 1rem var(--letra); padding: .35rem .5rem; background: #fffaf0; color: var(--texto); border: 2.5px solid #a8764a; border-radius: 10px; -webkit-text-stroke: 0; }
+:focus-visible { outline: 3px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 6px var(--tinta); }
+.pestanas { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .8rem; } .pestanas button { padding: .3rem .8rem; font-size: 1rem; }
+.signo { width: 1.3rem; height: 1.3rem; border-radius: 50%; border: 1.5px solid var(--tinta); vertical-align: -.3rem; margin-right: .3rem; }
+.rebano { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.8rem, 1fr)); gap: .7rem; }
+.error { margin: 0; padding: .4rem .9rem; border-radius: 12px; border: 3px solid var(--tinta); background: #ffd9cc; color: #8f2415; font-weight: 800; }
+@media (prefers-reduced-motion: reduce) { *, *::before { transition: none !important; animation: none !important; } }
+
+/* Dinosaurios: el SVG se genera en dibujos.js, por eso sus clases son globales. */
+.dino { display: block; width: 100%; height: auto; overflow: visible; }
+.dino.espejo { transform: scaleX(-1); }
+.dino.caido { transform: translateY(16%) rotate(4deg) scaleY(-.9) scaleX(.9); filter: saturate(.3); opacity: .72; transition: transform .4s, opacity .4s; }
+.dino.espejo.caido { transform: translateY(16%) rotate(-4deg) scale(-.9, -.9); }
+.dino.caido :is(.sombra, .suelo) { display: none; }
+.dino .torso { transform-origin: 105px 157px; }
+.dino:not(.caido) .torso { animation: respirar 2.4s ease-in-out var(--fase, 0s) infinite; }
+.dino:not(.caido) .cola { animation: menear 1.9s ease-in-out var(--fase, 0s) infinite; }
+.dino:not(.caido) .ojo { animation: pestanear 4.7s var(--fase, 0s) infinite; }
+.dino:not(.caido) .copete { animation: mecer 2.4s ease-in-out var(--fase, 0s) infinite; }
+.dino:not(.caido) .ala { animation: aletear 1.2s ease-in-out infinite; } .dino:not(.caido) .garra { animation: mecer 1.8s ease-in-out var(--fase, 0s) infinite; }
+.dino .vapor { animation: subir 1.3s ease-in-out infinite; }
+/* Gestos: anda, salta, festeja, ataca y golpe. */
+.dino.anda .torso { animation: trote .44s ease-in-out infinite; } .dino.anda .cola { animation-duration: .44s; }
+.dino.anda .pata { animation: paso .44s ease-in-out infinite; } .dino.anda .p2, .dino.anda .p1 { animation-delay: -.22s; }
+.dino.salta .torso { animation: salto .8s ease-in-out; } .dino.salta .sombra { animation: encoger .8s ease-in-out; } .dino.salta .pata { animation: colgar .8s ease-in-out; }
+.dino.festeja .torso { animation: salto .62s ease-in-out infinite; } .dino.festeja .sombra { animation: encoger .62s ease-in-out infinite; } .dino.festeja .pata { animation: colgar .62s ease-in-out infinite; } .dino.festeja .cola, .dino.festeja .ala, .dino.salta .ala { animation-duration: .31s; }
+.dino.ataca .torso { animation: embestir .5s ease-in-out; } .dino.ataca .cola { animation: coletazo .5s ease-in-out; } .dino.ataca .garra { animation: zarpazo .5s ease-in-out; }
+.dino.golpe .torso { animation: aplastar .45s ease-out; } .dino.golpe .ojo { animation: apretar .45s; }
+@keyframes respirar { 50% { transform: scale(1.025, .965); } }
+@keyframes menear { 50% { transform: rotate(9deg); } }
+@keyframes mecer { 25% { transform: rotate(-3deg); } 75% { transform: rotate(4deg); } }
+@keyframes aletear { 50% { transform: rotate(16deg) scaleY(.86); } }
+@keyframes subir { 50% { transform: translateY(-2.5px); } }
+@keyframes trote { 0%, 50%, 100% { transform: scale(1.03, .96); } 25% { transform: translateY(-6px) rotate(-3deg) scale(.98, 1.03); } 75% { transform: translateY(-6px) rotate(3deg) scale(.98, 1.03); } }
+@keyframes paso { 0%, 100% { transform: rotate(24deg); } 50% { transform: rotate(-24deg); } }
+@keyframes salto { 0%, 100% { transform: none; } 18% { transform: scale(1.1, .84); } 50% { transform: translateY(-30px) scale(.94, 1.08); } 82% { transform: scale(1.09, .86); } }
+@keyframes colgar { 0%, 22%, 78%, 100% { transform: none; } 50% { transform: rotate(14deg) scaleY(1.14); } }
+@keyframes encoger { 0%, 18%, 82%, 100% { transform: none; } 50% { transform: scale(.7); opacity: .6; } }
+@keyframes embestir { 25% { transform: rotate(-9deg) scale(.95, 1.04); } 55% { transform: translateX(10px) rotate(12deg) scale(1.08, .94); } }
+@keyframes coletazo { 40% { transform: rotate(-24deg); } 70% { transform: rotate(30deg); } }
+@keyframes zarpazo { 50% { transform: translate(8px, -8px) rotate(-32deg) scale(1.2); } }
+@keyframes aplastar { 20% { transform: scale(1.18, .74); } 50% { transform: scale(.9, 1.1); } 75% { transform: scale(1.05, .95); } }
+@keyframes apretar { 0%, 70% { transform: scaleY(.18); } }
+@keyframes pestanear { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+
+/* Efectos creados por Escenario.svelte */
+.numero, .rotulo, .retazo, .proyectil { position: absolute; white-space: nowrap; font-family: var(--titular); }
+.numero { font-size: 1.15rem; color: var(--tela); -webkit-text-stroke: 5px var(--tinta); paint-order: stroke fill; }
+.numero.dano { font-size: 1.7rem; color: #ff9b84; } .numero.critico { font-size: 3rem; color: #ffd45e; }
+.numero.cura { font-size: 1.5rem; color: #a5efc0; } .numero.defensa { color: #a9dcf5; } .numero.combo { font-size: 1.35rem; color: #ffd45e; }
+.critazo { position: absolute; white-space: nowrap; font: 400 4.2rem/1 var(--titular); color: #ffe24a; -webkit-text-stroke: 14px #6b1108; paint-order: stroke fill; filter: drop-shadow(0 5px 0 #0008) drop-shadow(0 0 16px #ff7a1e); }
+.rotulo { background: var(--tinta); color: var(--tela); padding: .15rem .7rem; border-radius: 10px; font-size: 1.05rem; padding: .25rem .9rem; }
+.retazo { width: 13px; height: 13px; border: 2px solid var(--tinta); }
+.proyectil { width: 26px; height: 26px; border: 3px solid var(--tinta); border-radius: 6px 14px; }
+@media (prefers-reduced-motion: reduce) { .dino * { animation: none !important; } }
+
+/* Móvil: página de 540 de alto (ver main.js). */
+.tactil, .tactil * { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; touch-action: manipulation; overscroll-behavior: none; }
+.tactil .cosa .dino * { animation: none !important; } /* once a la vez: quietos, para que el menú vaya fluido */
+.tactil input { user-select: text; -webkit-user-select: text; }
+.tactil main .valle.lejos > svg { filter: none; transform: none; opacity: .55; } .tactil main:has(> .valle.lejos) { background: #dfe9c8; } /* desenfocar la pantalla entera pesa demasiado */

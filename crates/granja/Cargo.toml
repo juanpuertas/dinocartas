@@ -1,0 +1,12 @@
+[package]
+name = "remiendos-granja"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde.workspace = true
+remiendos-core.workspace = true
+
+[dev-dependencies]
+remiendos-content.workspace = true
+serde_json.workspace = true

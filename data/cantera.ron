@@ -1,0 +1,105 @@
+// Sala 1 de la campaña. Los combates van de más fácil a más difícil.
+(
+  id: "cantera",
+  nombre: "La Cantera",
+  material: Tierra,
+  pisos: [Combate, Combate, Evento, Combate, Combate, Taller, Combate, Elite, Combate, Evento, Combate, Jefe],
+  ecos: [],
+  cierre: "Las huellas siguen escaleras abajo, hacia el Cuarto de Máquinas.",
+  intro: [
+    "La Relojera guardaba aquí la arcilla con la que os hizo. Hace tres lunas que no baja nadie.",
+    "Esta mañana, a Terrón se le ha abierto la costura del cuello. Nadie sabe volver a cerrarla.",
+    "Las huellas de sus botas entran en la Cantera. No hay ninguna que salga.",
+  ],
+  combates: [
+    (nombre: "Los Guijarros", texto: "Juguetes a medio cocer que muerden todo lo que se mueve.", bot: Aprendiz, vida: 70, aspecto: "", reglas: [], equipo: (
+      (nombre: "Guijarro", cuerpo: Tierra, piezas: ("tierra_cabeza_4", "tierra_manos", "tierra_lomo", "tierra_cola_4"), nucleo: "nucleo_tierra"),
+      (nombre: "China", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos", "tierra_lomo_4", "tierra_cola"), nucleo: "nucleo_tierra"),
+      (nombre: "Canto", cuerpo: Agua, piezas: ("agua_cabeza", "agua_manos", "agua_lomo", "agua_cola"), nucleo: "nucleo_agua"),
+    )),
+    (nombre: "Patrulla de Barro", texto: "Siguen vigilando la puerta para alguien que ya no vuelve.", bot: Aprendiz, vida: 80, aspecto: "", reglas: [], equipo: (
+      (nombre: "Cabo Lodo", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos_3", "tierra_lomo", "tierra_cola"), nucleo: "nucleo_tierra"),
+      (nombre: "Grumete", cuerpo: Planta, piezas: ("planta_cabeza", "planta_manos", "planta_lomo", "planta_cola"), nucleo: "nucleo_planta"),
+      (nombre: "Silbato", cuerpo: Aire, piezas: ("aire_cabeza_4", "aire_manos", "aire_lomo", "aire_cola"), nucleo: "nucleo_aire"),
+    )),
+    (nombre: "Los Desmoldados", texto: "Salieron del molde antes de tiempo y no se lo perdonan a nadie.", bot: Oficial, vida: 70, aspecto: "", reglas: [], equipo: (
+      (nombre: "Rebaba", cuerpo: Tierra, piezas: ("tierra_cabeza_3", "tierra_manos", "tierra_lomo_3", "tierra_cola"), nucleo: "nucleo_tierra_3"),
+      (nombre: "Burbuja", cuerpo: Agua, piezas: ("agua_cabeza_4", "agua_manos_3", "agua_lomo", "agua_cola_3"), nucleo: "nucleo_agua"),
+      (nombre: "Poro", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos", "insecto_lomo", "insecto_cola"), nucleo: "nucleo_insecto"),
+    )),
+    (nombre: "Mineros de Hojalata", texto: "Pican la pared sin descanso. Ahora la pared eres tú.", bot: Oficial, vida: 75, aspecto: "", reglas: [], equipo: (
+      (nombre: "Pico", cuerpo: Rayo, piezas: ("rayo_cabeza", "rayo_manos_4", "rayo_lomo_3", "rayo_cola"), nucleo: "nucleo_rayo"),
+      (nombre: "Pala", cuerpo: Tierra, piezas: ("tierra_cabeza_2", "tierra_manos_3", "tierra_lomo_2", "tierra_cola_3"), nucleo: "nucleo_tierra"),
+      (nombre: "Farol", cuerpo: Insecto, piezas: ("insecto_cabeza_2", "insecto_manos", "insecto_lomo", "insecto_cola_2"), nucleo: "nucleo_insecto"),
+    )),
+    (nombre: "El Nido del Filón", texto: "Han hecho su casa entre las vetas y no aceptan visitas.", bot: Oficial, vida: 80, aspecto: "", reglas: [], equipo: (
+      (nombre: "Zumbón", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_4", "insecto_lomo_3", "insecto_cola_4"), nucleo: "nucleo_insecto"),
+      (nombre: "Larva", cuerpo: Insecto, piezas: ("insecto_cabeza_3", "insecto_manos_2", "insecto_lomo_4", "insecto_cola"), nucleo: "nucleo_insecto_2"),
+      (nombre: "Muro", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos", "tierra_lomo", "tierra_cola"), nucleo: "nucleo_tierra"),
+    )),
+    (nombre: "Goteras", texto: "El agua se cuela por el techo. Y algo se cuela con ella.", bot: Oficial, vida: 85, aspecto: "", reglas: [], equipo: (
+      (nombre: "Charco", cuerpo: Agua, piezas: ("agua_cabeza_2", "agua_manos_4", "agua_lomo_4", "agua_cola"), nucleo: "nucleo_agua_4"),
+      (nombre: "Gotín", cuerpo: Agua, piezas: ("agua_cabeza_3", "agua_manos", "agua_lomo_3", "agua_cola_3"), nucleo: "nucleo_agua_2"),
+      (nombre: "Verdín", cuerpo: Planta, piezas: ("planta_cabeza_2", "planta_manos", "planta_lomo_3", "planta_cola"), nucleo: "nucleo_planta"),
+    )),
+    (nombre: "Los Contrapesos", texto: "Uno aguanta, otro empuja y el tercero espera a que tropieces.", bot: Oficial, vida: 90, aspecto: "", reglas: [], equipo: (
+      (nombre: "Lastre", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos_2", "tierra_lomo", "tierra_cola"), nucleo: "nucleo_tierra_4"),
+      (nombre: "Polea", cuerpo: Rayo, piezas: ("rayo_cabeza_3", "rayo_manos", "rayo_lomo_2", "rayo_cola_2"), nucleo: "nucleo_rayo"),
+      (nombre: "Cuerda", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_2", "insecto_lomo_2", "insecto_cola_3"), nucleo: "nucleo_insecto"),
+    )),
+    (nombre: "Raíces en la Roca", texto: "Llevan años abriendo la piedra. Tienen paciencia de sobra.", bot: Oficial, vida: 95, aspecto: "", reglas: [], equipo: (
+      (nombre: "Tocón", cuerpo: Planta, piezas: ("planta_cabeza_3", "planta_manos_3", "planta_lomo_2", "planta_cola_4"), nucleo: "nucleo_planta_2"),
+      (nombre: "Hebra", cuerpo: Planta, piezas: ("planta_cabeza", "planta_manos_2", "planta_lomo", "planta_cola_2"), nucleo: "nucleo_planta"),
+      (nombre: "Brizna", cuerpo: Aire, piezas: ("aire_cabeza", "aire_manos_3", "aire_lomo_2", "aire_cola"), nucleo: "nucleo_aire"),
+    )),
+    (nombre: "Guardia del Horno", texto: "Protegen la última puerta. Detrás se oye algo muy grande.", bot: Oficial, vida: 92, aspecto: "", reglas: [], equipo: (
+      (nombre: "Tizne", cuerpo: Tierra, piezas: ("tierra_cabeza_3", "tierra_manos", "tierra_lomo_3", "tierra_cola_2"), nucleo: "nucleo_tierra_3"),
+      (nombre: "Chispa", cuerpo: Rayo, piezas: ("rayo_cabeza_2", "rayo_manos_3", "rayo_lomo_4", "rayo_cola"), nucleo: "nucleo_rayo_3"),
+      (nombre: "Ascua", cuerpo: Rayo, piezas: ("rayo_cabeza_4", "rayo_manos", "rayo_lomo", "rayo_cola_3"), nucleo: "nucleo_rayo"),
+    )),
+  ],
+  elites: [
+    (nombre: "El Capataz", texto: "Cada tres rondas golpea el techo y caen rocas sobre los que van delante, sean de quien sean.", bot: Oficial, vida: 105, aspecto: "", reglas: [Desprendimiento(cada: 3, dano: 60)], equipo: (
+      (nombre: "Capataz", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos_2", "tierra_lomo", "tierra_cola_2"), nucleo: "nucleo_tierra"),
+      (nombre: "Cincel", cuerpo: Rayo, piezas: ("rayo_cabeza_2", "rayo_manos_4", "rayo_lomo", "rayo_cola"), nucleo: "nucleo_rayo_4"),
+      (nombre: "Vagoneta", cuerpo: Tierra, piezas: ("tierra_cabeza_2", "tierra_manos_3", "tierra_lomo_2", "tierra_cola"), nucleo: "nucleo_tierra_2"),
+    )),
+    (nombre: "Las Hermanas Pizarra", texto: "Tres hermanas y un techo que cruje cada dos rondas.", bot: Oficial, vida: 92, aspecto: "", reglas: [Desprendimiento(cada: 2, dano: 35)], equipo: (
+      (nombre: "Mayor", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos", "tierra_lomo", "tierra_cola"), nucleo: "nucleo_tierra_3"),
+      (nombre: "Mediana", cuerpo: Agua, piezas: ("agua_cabeza_2", "agua_manos", "agua_lomo_2", "agua_cola_4"), nucleo: "nucleo_agua_3"),
+      (nombre: "Menor", cuerpo: Aire, piezas: ("aire_cabeza_3", "aire_manos_3", "aire_lomo", "aire_cola_4"), nucleo: "nucleo_aire_2"),
+    )),
+  ],
+  jefe:
+    (nombre: "La Vasija Hueca", texto: "Se agrieta al perder un tercio de su vida y otra vez al perder dos: entonces recompone a sus Añicos caídos. Acaba con ella, no con ellos.", bot: Maestra, vida: 68, aspecto: "vasija", reglas: [Grietas], equipo: (
+      (nombre: "Vasija Hueca", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos_2", "tierra_lomo_2", "tierra_cola"), nucleo: "nucleo_tierra"),
+      (nombre: "Añico Mayor", cuerpo: Tierra, piezas: ("tierra_cabeza_3", "tierra_manos", "tierra_lomo_3", "tierra_cola_4"), nucleo: "nucleo_tierra_2"),
+      (nombre: "Añico Menor", cuerpo: Agua, piezas: ("agua_cabeza_3", "agua_manos", "agua_lomo", "agua_cola_3"), nucleo: "nucleo_agua"),
+    )),
+  eventos: [
+    (titulo: "El torno que sigue girando", texto: "Un torno da vueltas solo, con un pegote de arcilla fresca encima.", opciones: [
+      (texto: "Dejar que os dé forma", efectos: [Vida(30), Herir(10)], resultado: "Duele un poco, pero salís más robustos."),
+      (texto: "Descansar con su zumbido", efectos: [Curar(35)], resultado: "Os despertáis con las costuras más firmes."),
+    ]),
+    (titulo: "Una caja de repuestos", texto: "La letra de la Relojera: «No abrir. Todavía no son de nadie».", opciones: [
+      (texto: "Abrirla", efectos: [Pieza, Decision("abrio_la_caja")], resultado: "Una pieza rueda hasta vuestros pies, como si os esperase."),
+      (texto: "Respetar la nota", efectos: [Curar(20), Decision("respeto_la_nota")], resultado: "La tapa se entreabre y sale un calor amable."),
+    ]),
+    (titulo: "Un puente de tablas", texto: "Cruje. Al otro lado brilla algo entre los cascotes.", opciones: [
+      (texto: "Cruzar a por ello", efectos: [Herir(20), Pieza], resultado: "Una tabla cede, pero volvéis con el botín."),
+      (texto: "Dar un rodeo", efectos: [Curar(10)], resultado: "Tardáis más, y el paseo os sienta bien."),
+    ]),
+    (titulo: "El juguete sin cabeza", texto: "Está sentado contra la pared. Levanta una mano y os saluda.", opciones: [
+      (texto: "Coserle un botón a modo de ojo", efectos: [Herir(10), Vida(20), Decision("ayudo_al_juguete")], resultado: "Os señala un atajo y os regala parte de su relleno."),
+      (texto: "Devolverle el saludo y seguir", efectos: [Curar(15)], resultado: "Se queda moviendo la mano hasta que lo perdéis de vista."),
+    ]),
+    (titulo: "Agua de lluvia", texto: "Un cubo lleno hasta el borde. El reflejo que veis no es del todo el vuestro.", opciones: [
+      (texto: "Beber", efectos: [Curar(50)], resultado: "Fresca y con sabor a hojalata."),
+      (texto: "Lavar las costuras a fondo", efectos: [Vida(20)], resultado: "Quedan limpias y más prietas."),
+    ]),
+  ],
+  final_: (titulo: "Lo que había dentro", texto: "La Vasija se parte en dos. El cangrejo que vivía dentro abraza la bufanda de la Relojera, enrollada con cuidado. «No la rompí yo», dice con un hilo de voz. «Me pidió que se la guardara».", opciones: [
+    (texto: "Recomponer la Vasija", efectos: [Curar(100), Decision("vasija_recompuesta")], resultado: "Pieza a pieza, vuelve a tenerse en pie. «Bajó al Cuarto de Máquinas», os susurra. «Tenía prisa»."),
+    (texto: "Llevaros la bufanda", efectos: [Curar(100), Vida(20), Decision("bufanda_en_mano")], resultado: "Huele a aceite de máquina. Ya sabéis por dónde seguir."),
+  ]),
+)

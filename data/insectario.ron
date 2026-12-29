@@ -1,0 +1,110 @@
+// Sala 6 y última de la campaña: combos. Los combates van de más fácil a más difícil.
+(
+  id: "insectario",
+  nombre: "El Insectario",
+  material: Insecto,
+  pisos: [Combate, Combate, Evento, Combate, Taller, Combate, Combate, Elite, Evento, Combate, Combate, Jefe],
+  intro: [
+    "Vitrinas abiertas, alfileres sin nada que sujetar y kilómetros de seda.",
+    "Aquí todos cosen. Nadie levanta la vista. Nadie se atreve a parar.",
+    "Al fondo, bajo cien nudos, hay algo del tamaño de una persona. Respira despacio.",
+  ],
+  ecos: [
+    ("marea_guarda", "El agua ha entrado con vosotros, en un hilito por el suelo. No quiere perdérselo."),
+    ("gota_de_memoria", "La gota brilla más cuanto más os acercáis."),
+    ("cuco_arreglado", "Lejos, arriba, un cuco da las tres. Esta vez son las tres."),
+    ("vasija_recompuesta", "Oís barro que baja escalones, vapor que resopla, hojas que se arrastran. No habéis venido solos."),
+  ],
+  cierre: "El taller vuelve a tener ruido. Ya no es el taller sin dueña.",
+  combates: [
+    (nombre: "Aprendices de Costura", texto: "Cosen todo lo que se está quieto. No os quedéis quietos.", bot: Oficial, vida: 139, aspecto: "", reglas: [], equipo: (
+      (nombre: "Hebra", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_2", "insecto_lomo", "insecto_cola_3"), nucleo: "nucleo_insecto"),
+      (nombre: "Alfiler", cuerpo: Insecto, piezas: ("insecto_cabeza_4", "insecto_manos_4", "insecto_lomo_4", "insecto_cola_4"), nucleo: "nucleo_insecto_3"),
+      (nombre: "Acerico", cuerpo: Tierra, piezas: ("tierra_cabeza_2", "tierra_manos_4", "tierra_lomo_3", "tierra_cola"), nucleo: "nucleo_tierra_4"),
+    )),
+    (nombre: "Escarabajos Peloteros", texto: "La bola es lana. La han hecho con paciencia y con vuestros vecinos.", bot: Oficial, vida: 143, aspecto: "", reglas: [], equipo: (
+      (nombre: "Pelota", cuerpo: Tierra, piezas: ("tierra_cabeza_4", "tierra_manos_2", "tierra_lomo_2", "tierra_cola_2"), nucleo: "nucleo_tierra"),
+      (nombre: "Empuja", cuerpo: Insecto, piezas: ("insecto_cabeza_4", "insecto_manos", "insecto_lomo_3", "insecto_cola"), nucleo: "nucleo_insecto_4"),
+      (nombre: "Rueda", cuerpo: Rayo, piezas: ("rayo_cabeza_3", "rayo_manos_3", "rayo_lomo_3", "rayo_cola_4"), nucleo: "nucleo_rayo_4"),
+    )),
+    (nombre: "Las Polillas", texto: "Comen lana, fieltro y paciencia.", bot: Oficial, vida: 147, aspecto: "", reglas: [], equipo: (
+      (nombre: "Polvillo", cuerpo: Insecto, piezas: ("insecto_cabeza_2", "insecto_manos_2", "insecto_lomo_2", "insecto_cola_2"), nucleo: "nucleo_insecto"),
+      (nombre: "Ropavieja", cuerpo: Aire, piezas: ("aire_cabeza_4", "aire_manos_2", "aire_lomo", "aire_cola_2"), nucleo: "nucleo_aire"),
+      (nombre: "Naftalina", cuerpo: Planta, piezas: ("planta_cabeza", "planta_manos_4", "planta_lomo_2", "planta_cola_2"), nucleo: "nucleo_planta_4"),
+    )),
+    (nombre: "Grillos de Cuerda", texto: "Tocan todos la misma canción, cada uno a su hora.", bot: Oficial, vida: 151, aspecto: "", reglas: [], equipo: (
+      (nombre: "Cri", cuerpo: Rayo, piezas: ("rayo_cabeza", "rayo_manos_3", "rayo_lomo_3", "rayo_cola_2"), nucleo: "nucleo_rayo"),
+      (nombre: "Arco", cuerpo: Aire, piezas: ("aire_cabeza", "aire_manos_3", "aire_lomo_2", "aire_cola_4"), nucleo: "nucleo_aire_2"),
+      (nombre: "Compás", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_4", "insecto_lomo", "insecto_cola_2"), nucleo: "nucleo_insecto"),
+    )),
+    (nombre: "El Bastidor", texto: "Un marco de madera, tela tensa y muy mala idea.", bot: Oficial, vida: 136, aspecto: "", reglas: [], equipo: (
+      (nombre: "Marco", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos_3", "tierra_lomo_2", "tierra_cola_3"), nucleo: "nucleo_tierra_2"),
+      (nombre: "Trama", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_3", "insecto_lomo_2", "insecto_cola"), nucleo: "nucleo_insecto_2"),
+      (nombre: "Urdimbre", cuerpo: Insecto, piezas: ("insecto_cabeza_4", "insecto_manos_2", "insecto_lomo_3", "insecto_cola_3"), nucleo: "nucleo_insecto_2"),
+    )),
+    (nombre: "Mantis Sastre", texto: "Toma medidas con las guadañas.", bot: Oficial, vida: 159, aspecto: "", reglas: [], equipo: (
+      (nombre: "Patrón", cuerpo: Planta, piezas: ("planta_cabeza_3", "planta_manos_3", "planta_lomo_2", "planta_cola_4"), nucleo: "nucleo_planta_2"),
+      (nombre: "Jaboncillo", cuerpo: Aire, piezas: ("aire_cabeza_3", "aire_manos_4", "aire_lomo_4", "aire_cola_2"), nucleo: "nucleo_aire_3"),
+      (nombre: "Sastre", cuerpo: Insecto, piezas: ("insecto_cabeza_4", "insecto_manos_3", "insecto_lomo_2", "insecto_cola_4"), nucleo: "nucleo_insecto_4"),
+    )),
+    (nombre: "La Cadeneta", texto: "Donde termina uno empieza el siguiente.", bot: Maestra, vida: 136, aspecto: "", reglas: [], equipo: (
+      (nombre: "Eslabón", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos", "insecto_lomo", "insecto_cola"), nucleo: "nucleo_insecto_2"),
+      (nombre: "Cadena", cuerpo: Planta, piezas: ("planta_cabeza_2", "planta_manos_2", "planta_lomo_3", "planta_cola_2"), nucleo: "nucleo_planta_3"),
+      (nombre: "Cierre", cuerpo: Tierra, piezas: ("tierra_cabeza_3", "tierra_manos", "tierra_lomo_2", "tierra_cola_4"), nucleo: "nucleo_tierra_2"),
+    )),
+    (nombre: "Las Tres Agujas", texto: "Una enhebra, otra cose y la tercera nunca avisa.", bot: Maestra, vida: 140, aspecto: "", reglas: [], equipo: (
+      (nombre: "Enhebra", cuerpo: Aire, piezas: ("aire_cabeza", "aire_manos_2", "aire_lomo_2", "aire_cola"), nucleo: "nucleo_aire"),
+      (nombre: "Cose", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_3", "insecto_lomo", "insecto_cola"), nucleo: "nucleo_insecto"),
+      (nombre: "Remata", cuerpo: Rayo, piezas: ("rayo_cabeza_4", "rayo_manos", "rayo_lomo_3", "rayo_cola_3"), nucleo: "nucleo_rayo_3"),
+    )),
+    (nombre: "Damas de la Reina", texto: "Os abren paso con una reverencia. Es una trampa muy educada.", bot: Maestra, vida: 144, aspecto: "", reglas: [], equipo: (
+      (nombre: "Dama Seda", cuerpo: Insecto, piezas: ("insecto_cabeza_2", "insecto_manos_2", "insecto_lomo_3", "insecto_cola_3"), nucleo: "nucleo_insecto_2"),
+      (nombre: "Dama Lino", cuerpo: Planta, piezas: ("planta_cabeza_2", "planta_manos_4", "planta_lomo_3", "planta_cola"), nucleo: "nucleo_planta_3"),
+      (nombre: "Dama Tul", cuerpo: Aire, piezas: ("aire_cabeza_4", "aire_manos_4", "aire_lomo_2", "aire_cola_4"), nucleo: "nucleo_aire_3"),
+    )),
+  ],
+  elites: [
+    (nombre: "El Telar", texto: "Al cerrar la ronda, cada combo distinto que haya hecho un equipo quita 20 de vida al que va delante en el otro.", bot: Maestra, vida: 136, aspecto: "", reglas: [Telar(dano: 20)], equipo: (
+      (nombre: "Lanzadera", cuerpo: Rayo, piezas: ("rayo_cabeza_3", "insecto_manos_4", "rayo_lomo_3", "aire_cola_2"), nucleo: "nucleo_rayo_4"),
+      (nombre: "Peine", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_2", "tierra_lomo_2", "insecto_cola"), nucleo: "nucleo_insecto_2"),
+      (nombre: "Pedal", cuerpo: Tierra, piezas: ("tierra_cabeza", "tierra_manos_3", "insecto_lomo_3", "tierra_cola"), nucleo: "nucleo_tierra_2"),
+    )),
+    (nombre: "La Tejedora Ciega", texto: "Cada dos rondas, los que van delante quedan Enredados y no pueden usar Manos la ronda siguiente.", bot: Maestra, vida: 98, aspecto: "", reglas: [Polen(cada: 2, estado: Enredado, rondas: 1)], equipo: (
+      (nombre: "Tejedora", cuerpo: Insecto, piezas: ("insecto_cabeza_4", "insecto_manos_3", "insecto_lomo_3", "insecto_cola_4"), nucleo: "nucleo_insecto_4"),
+      (nombre: "Ovillo", cuerpo: Tierra, piezas: ("tierra_cabeza_2", "tierra_manos", "tierra_lomo_2", "tierra_cola_3"), nucleo: "nucleo_tierra_3"),
+      (nombre: "Cabo Suelto", cuerpo: Aire, piezas: ("aire_cabeza_3", "aire_manos", "aire_lomo_2", "aire_cola_4"), nucleo: "nucleo_aire_2"),
+    )),
+  ],
+  jefe: (nombre: "La Reina de los Nudos", texto: "Cada ronda, si tu equipo no logra 2 combos distintos, aprieta un nudo: se cura 45 y enreda a tu dinosaurio más sano. Combina: Puntada, Costura, Contraste, Relevo u Obra maestra.", bot: Maestra, vida: 185, aspecto: "reina", reglas: [Nudos(combos: 2, cura: 45)], equipo: (
+      (nombre: "La Reina de los Nudos", cuerpo: Insecto, piezas: ("insecto_cabeza", "insecto_manos_2", "insecto_lomo_3", "insecto_cola"), nucleo: "nucleo_insecto_2"),
+      (nombre: "Lazada", cuerpo: Insecto, piezas: ("insecto_cabeza_4", "insecto_manos_3", "insecto_lomo", "insecto_cola_4"), nucleo: "nucleo_insecto"),
+      (nombre: "Presilla", cuerpo: Planta, piezas: ("planta_cabeza_2", "planta_manos_2", "planta_lomo_3", "planta_cola_2"), nucleo: "nucleo_planta_3"),
+    )),
+  eventos: [
+    (titulo: "Vitrina con vuestros nombres", texto: "Tres huecos, tres etiquetas y tres alfileres sin estrenar.", opciones: [
+      (texto: "Quitar las etiquetas", efectos: [Vida(25), Decision("sin_etiquetas")], resultado: "Os las pegáis en la espalda unos a otros. Mejor ahí."),
+      (texto: "Usar los alfileres", efectos: [Pieza], resultado: "Bien doblados, sirven para casi todo."),
+    ]),
+    (titulo: "La mariposa sin color", texto: "Está a medio pintar. A su lado hay tres botes secos.", opciones: [
+      (texto: "Prestarle vuestro color", efectos: [Herir(15), Vida(35)], resultado: "Sale volando a manchas. Vosotros quedáis un poco más pálidos y mucho más anchos."),
+      (texto: "Humedecer los botes", efectos: [Curar(35)], resultado: "Basta para un ala. Ella dice que con una se apaña."),
+    ]),
+    (titulo: "Costurero abandonado", texto: "Todo ordenado por colores. Falta justo el vuestro.", opciones: [
+      (texto: "Repasaros las costuras", efectos: [Curar(50)], resultado: "Puntada corta y apretada, como hacía ella."),
+      (texto: "Rebuscar", efectos: [Pieza], resultado: "Debajo del todo, donde siempre está lo bueno."),
+    ]),
+    (titulo: "La hormiga contable", texto: "Lleva la cuenta de las puntadas de todo el taller. Va por nueve millones.", opciones: [
+      (texto: "Ayudarla a contar", efectos: [Curar(20), Vida(20)], resultado: "Os perdéis en el cuatrocientos. Ella no."),
+      (texto: "Preguntarle cuántas quedan", efectos: [Vida(25), Decision("sabe_la_cuenta")], resultado: "Mira el libro, mira al fondo de la sala y cierra el libro."),
+    ]),
+    (titulo: "Seda para dormir", texto: "Una hamaca se teje sola a vuestra medida.", opciones: [
+      (texto: "Dormir", efectos: [Curar(60)], resultado: "Soñáis que alguien os da la vuelta y os borda el nombre por dentro."),
+      (texto: "Deshacerla con cuidado", efectos: [Herir(10), Pieza], resultado: "El hilo era bueno. Lo que envolvía, mejor."),
+    ]),
+  ],
+  final_: (titulo: "La última puntada", texto: "La Reina afloja los nudos uno a uno. Debajo está la Relojera, dormida, con un hilo muy corto en la muñeca. «No la tenía presa», dice. «La estaba sujetando. Me he quedado sin nudos. Os toca».", opciones: [
+      (texto: "Darle cada uno un poco de vuestro hilo", efectos: [Curar(100), Decision("final_hilo")], resultado: "Tiráis los tres a la vez. Duele lo justo. Ella abre los ojos y os cuenta, como siempre: uno, dos, tres. Seréis un poco más cortos, y ella también. Pero el tiempo que quede lo gastaréis juntos."),
+      (texto: "Plantar la raíz junto a su mano", efectos: [Curar(100), Decision("final_raiz")], resultado: "La raíz de la Madre busca el hilo y lo abraza. La Relojera despierta con hojas en el pelo. Ya nadie se descose, y ya nadie puede irse muy lejos. Por las ventanas del taller empieza a crecer un jardín.", requiere: ["raiz_aceptada", "canto_a_la_maceta"]),
+      (texto: "Darle cuerda, como a los relojes", efectos: [Curar(100), Decision("final_cuerda")], resultado: "Encajáis la pieza en el cierre de su reloj y giráis. Tic. Aguantará un día. Mañana le daréis cuerda otra vez, y ella a vosotros. Así funcionan las cosas que se cuidan.", requiere: ["dio_cuerda", "pieza_de_caldera", "cuco_arreglado"]),
+    ]),
+)
