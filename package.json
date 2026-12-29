@@ -6,6 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "motor-web": "cargo build --profile web -p remiendos-web --target wasm32-unknown-unknown && node -e \"const f=require('fs');f.mkdirSync('ui/web',{recursive:true});f.copyFileSync('target/wasm32-unknown-unknown/web/remiendos_web.wasm','ui/web/juego.wasm')\"",
+    "dev-web": "pnpm motor-web && vite --mode web",
+    "build-web": "pnpm motor-web && vite build --mode web",
     "tauri": "tauri"
   },
   "dependencies": {

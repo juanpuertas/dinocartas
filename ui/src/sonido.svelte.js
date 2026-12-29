@@ -20,7 +20,7 @@ export function ajustar(cambios) {
   canales.musica.gain.setTargetAtTime(curva(S.musica), ctx.currentTime, 0.03)
 }
 function despertar() {
-  if (ctx) { if (!document.hidden && ctx.state === 'suspended') ctx.resume(); return }
+  if (ctx) { /* el iPhone la deja 'interrupted' tras una llamada */ if (!document.hidden && ctx.state !== 'running') ctx.resume(); return }
   try { ctx = new AudioContext() } catch { return } // sin tarjeta de sonido se juega igual, en silencio
   general = ctx.createGain()
   const limite = ctx.createDynamicsCompressor() // evita que muchos golpes juntos saturen

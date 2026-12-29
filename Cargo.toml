@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["crates/core", "crates/content", "crates/ai", "crates/sim", "crates/net", "crates/campana", "crates/granja", "src-tauri"]
+members = ["crates/core", "crates/content", "crates/ai", "crates/sim", "crates/net", "crates/campana", "crates/granja", "crates/puente", "crates/web", "src-tauri"]
 
 [workspace.dependencies]
 serde = { version = "1", features = ["derive", "rc"] }
@@ -12,8 +12,18 @@ remiendos-ai = { path = "crates/ai" }
 remiendos-campana = { path = "crates/campana" }
 remiendos-granja = { path = "crates/granja" }
 remiendos-net = { path = "crates/net" }
+remiendos-puente = { path = "crates/puente" }
 remiendos-sim = { path = "crates/sim" }
 
 # El motor simula miles de combates: compensa optimizarlo también en desarrollo.
 [profile.dev]
 opt-level = 1
+
+# La versión del navegador se descarga cada vez: que pese poco.
+[profile.web]
+inherits = "release"
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

@@ -83,3 +83,11 @@ select, input { font: 700 1rem var(--letra); padding: .35rem .5rem; background: 
 .tactil .cosa .dino * { animation: none !important; } /* once a la vez: quietos, para que el menú vaya fluido */
 .tactil input { user-select: text; -webkit-user-select: text; }
 .tactil main .valle.lejos > svg { filter: none; transform: none; opacity: .55; } .tactil main:has(> .valle.lejos) { background: #dfe9c8; } /* desenfocar la pantalla entera pesa demasiado */
+
+/* Navegador: en vertical se pide girar el teléfono (ver main.js). La página ahí mide más de 1000 de ancho, de ahí los vw. */
+.web body { background: #2c4a2f; }
+#gira { display: none; }
+@media (orientation: portrait) {
+  .web.tactil #gira { display: grid; place-content: center; justify-items: center; gap: 4vw; position: fixed; inset: 0; z-index: 99; padding: 8vw; text-align: center; background: #2c4a2f; color: #fff; font-size: 4.6vw; }
+  #gira img { width: 38vw; } #gira h1 { font-size: 9vw; } #gira p { margin: 0; }
+}

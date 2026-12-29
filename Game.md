@@ -203,8 +203,10 @@ juego-axie/
     campana/    mapa, progreso, eventos y premios
     net/        anfitrión, cliente, descubrimiento LAN
     sim/        simulador masivo para equilibrar
+    puente/     todas las órdenes que la interfaz puede pedir, y el guardado; lo usan la app y la web
+    web/        el juego en WebAssembly para el navegador
   data/         piezas, estados, enemigos, salas, skins (RON)
-  src-tauri/    comandos, eventos, guardado
+  src-tauri/    ventana, ficheros y partidas en red
   ui/           Svelte + SVG
   assets/       arte y audio propios
 ```
@@ -246,6 +248,8 @@ No hay archivos de audio: todo se calcula con WebAudio al momento. `ui/src/canci
 - Desarrollo: `pnpm tauri dev`
 - Instalador de Windows: `pnpm tauri build` (sale en `target/release/bundle/nsis`). Al publicar otro, subir `version` en `tauri.conf.json`; todos deben tener la misma versión para jugar en red
 - APK de Android: `pnpm tauri android build --apk --target aarch64 --target armv7`, con `ANDROID_HOME`, `NDK_HOME` y `JAVA_HOME` apuntando a `%LOCALAPPDATA%\Android`. El proyecto está en `src-tauri/gen/android`. La firma son `patchosaurs.jks` y `firma.properties`, en esa misma carpeta: sin ellos no se puede publicar una actualización que se instale encima, así que hay que guardar copia
+- Navegador (iPhone): `pnpm dev-web` para probar y `pnpm build-web` para generar `dist-web` (una vez: `rustup target add wasm32-unknown-unknown`). Al subir a `main`, `.github/workflows/web.yml` lo publica en https://juanpuertas.github.io/dinocartas/. El motor corre en un hilo aparte (`ui/src/puente-obrero.js`), la partida se guarda en IndexedDB y funciona sin conexión. No tiene partidas en red. `$puente` es `puente-app.js` o `puente-web.js` según la versión (`vite.config.js`)
+- App de iPhone sin firmar: `.github/workflows/iphone.yml`, a mano. Caduca a los 7 días con un Apple ID gratuito
 - En el móvil la página mide 540 px de alto (`ui/src/main.js`) y `window.atras` (`App.svelte`) atiende el botón atrás
 - Pruebas: `cargo test --release`
 - Equilibrio: `cargo run --release -p remiendos-sim -- 10000 1 1` (partidas, bot A, bot B)
@@ -274,7 +278,7 @@ Un orquestador define los contratos (tipos, eventos, formato de datos) y reparte
 | Contenido | `data`, `crates/content` |
 | IA | `crates/ai` |
 | Red | `crates/net` |
-| Interfaz | `ui`, `src-tauri` |
+| Interfaz | `ui`, `src-tauri`, `crates/puente`, `crates/web` |
 | Arte | `assets` |
 | Persona (tú y tus amigos) | Probar, decidir qué divierte, aprobar el estilo |
 

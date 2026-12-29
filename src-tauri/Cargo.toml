@@ -12,12 +12,8 @@ tauri-build = { version = "2", features = [] }
 
 [dependencies]
 tauri = { version = "2", features = [] }
-serde.workspace = true
 remiendos-core.workspace = true
-remiendos-content.workspace = true
-remiendos-ai.workspace = true
 remiendos-sim.workspace = true
+remiendos-puente.workspace = true
 remiendos-net.workspace = true
-remiendos-campana.workspace = true
-remiendos-granja.workspace = true
 serde_json.workspace = true

@@ -1,10 +1,8 @@
-# Compila la versión de iPhone sin firmar en un Mac de GitHub. Arranca al subir a main, o a mano en Actions > iPhone > Run workflow.
+# Compila la versión de iPhone sin firmar en un Mac de GitHub. Se lanza a mano: Actions > iPhone > Run workflow.
 # El .ipa sale al final de la ejecución, en "Artifacts". Sideloadly o AltStore lo firman con un Apple ID gratuito.
 name: iPhone
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
 permissions:
   contents: read
 jobs:

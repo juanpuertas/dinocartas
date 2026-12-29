@@ -1,5 +1,5 @@
 <script>
-  import { invoke } from '@tauri-apps/api/core'
+  import { invoke } from '$puente'
   import { G, adulto, buscar, enEquipo, pedir, puestoDe } from './granja.svelte.js'
   import Animal from './Animal.svelte'
   import Genes from './Genes.svelte'

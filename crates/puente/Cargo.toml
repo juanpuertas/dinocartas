@@ -1,0 +1,14 @@
+[package]
+name = "remiendos-puente"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+remiendos-core.workspace = true
+remiendos-content.workspace = true
+remiendos-ai.workspace = true
+remiendos-sim.workspace = true
+remiendos-campana.workspace = true
+remiendos-granja.workspace = true

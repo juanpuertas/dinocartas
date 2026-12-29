@@ -1,0 +1,29 @@
+# Publica la versión de navegador en https://juanpuertas.github.io/dinocartas/ cada vez que se sube a main.
+# Una sola vez hay que activar Settings > Pages > Source: GitHub Actions.
+name: Web
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: { name: github-pages, url: "${{ steps.publicar.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install -g pnpm@12.3.4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: rustup toolchain install stable --profile minimal && rustup default stable && rustup target add wasm32-unknown-unknown
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build-web
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist-web }
+      - id: publicar
+        uses: actions/deploy-pages@v4

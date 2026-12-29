@@ -1,5 +1,5 @@
 <script>
-  import { invoke } from '@tauri-apps/api/core'
+  import { WEB, invoke } from '$puente'
   import { G } from './granja.svelte.js'
   import { I } from './iconos.js'
   let { equipo, ocupado, intentar, mismoPc, sala = $bindable() } = $props()
@@ -22,6 +22,7 @@
     <button class="suave" disabled={ocupado} onclick={cancelar}>Cerrar sala</button>
   {:else}
     <button disabled={ocupado} onclick={mismoPc}>Jugar en este dispositivo</button>
+    {#if WEB}<p>Os pasáis el teléfono en cada turno. Las partidas en red entre dos dispositivos están en las versiones de Windows y Android.</p>{:else}
     <p>En la misma red juegas como <b>{nombre}</b>. Se cambia en Ajustes.</p>
     <div class="fila">
       <button disabled={ocupado} onclick={crear}>Crear sala</button>
@@ -36,6 +37,7 @@
       {#each salas as s (s.id)}
         <div class="fila"><span>Sala de {s.nombre}</span><button disabled={ocupado} onclick={() => entrar(s.direccion)}>Unirse</button></div>
       {:else}<p>No hay salas en esta red. Prueba con la dirección.</p>{/each}
+    {/if}
     {/if}
   {/if}
 </div>

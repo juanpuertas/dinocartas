@@ -1,0 +1,3 @@
+{ "name": "Patchosaurs", "short_name": "Patchosaurs", "lang": "es", "start_url": "./", "scope": "./", "display": "fullscreen", "orientation": "landscape",
+  "background_color": "#2c4a2f", "theme_color": "#2c4a2f",
+  "icons": [{ "src": "icono-512.png", "sizes": "512x512", "type": "image/png" }, { "src": "icono-180.png", "sizes": "180x180", "type": "image/png" }] }

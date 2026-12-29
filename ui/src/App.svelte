@@ -1,7 +1,6 @@
 <script>
   import { onMount, tick } from 'svelte'
-  import { invoke } from '@tauri-apps/api/core'
-  import { listen } from '@tauri-apps/api/event'
+  import { invoke, listen } from '$puente'
   import { ACCIONES, ERRORES, ESTADOS, TIPOS, aplicar, cargarEquipos, contar, final, guardarEquipos, semilla } from './juego.js'
   import { leerEscenario } from './acabados.js'
   import Campana from './Campana.svelte'
@@ -348,7 +347,7 @@
 
 <style>
   .estado { display: block; margin-bottom: .2rem; padding: .15rem .5rem; border-radius: 8px; border-left: 5px solid #5fae3c; background: #fffaf0; } .estado.malo { border-color: #c43f2c; }
-  main { position: relative; height: 100vh; overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
+  main { position: relative; height: 100vh; height: 100dvh; overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
   /* El valle conserva la proporción del dibujo para que el equipo pise siempre el círculo. */
   .valle { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: max(100vw, 177.8vh); aspect-ratio: 1344 / 756; will-change: transform; }
   .valle > :global(svg) { display: block; width: 100%; height: 100%; } .valle.lejos > :global(svg) { filter: blur(7px) brightness(.86) saturate(.9); transform: scale(1.04); }
@@ -362,7 +361,7 @@
   .tostada { position: fixed; z-index: 60; left: 50%; top: 5.1rem; transform: translateX(-50%); display: flex; align-items: center; gap: .8rem; max-width: 90vw; padding: .5rem 1.3rem; border: 3px solid var(--tinta); border-radius: 16px; background: linear-gradient(#e6f8c4, #b9e07f); box-shadow: 0 5px 0 #0003; font: 400 1.15rem var(--titular); animation: caer .25s ease-out; pointer-events: none; } .tostada.mal { background: linear-gradient(#ffe1d6, #f7ae98); }
   @keyframes caer { from { transform: translate(-50%, -1.5rem); opacity: 0; } }
   /* Combate: el escenario llena la ventana y lo demás flota encima. */
-  main.jugando { display: block; position: relative; max-width: none; height: 100vh; padding: 0; overflow: hidden; }
+  main.jugando { display: block; position: relative; max-width: none; height: 100vh; height: 100dvh; padding: 0; overflow: hidden; }
   .mandos { position: absolute; right: 1rem; top: .8rem; z-index: 9; display: flex; gap: .45rem; }
   .mandos button { width: 2.9rem; height: 2.9rem; padding: .5rem; display: grid; place-items: center; border-radius: 12px; color: #f3ead2; font-size: 1.05rem; -webkit-text-stroke: 0; background: linear-gradient(#8f8a78, #57544a); box-shadow: inset 0 2px 0 #ffffff55, 0 3px 0 #0005; } .mandos :global(svg) { width: 100%; }
   .escenario { position: absolute; inset: 0; }

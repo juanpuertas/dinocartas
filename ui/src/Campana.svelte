@@ -1,6 +1,6 @@
 <script>
   import { onMount } from 'svelte'
-  import { invoke } from '@tauri-apps/api/core'
+  import { invoke } from '$puente'
   import { semilla } from './juego.js'
   import { ACABADOS } from './acabados.js'
   import Dino from './Dino.svelte'

@@ -1,5 +1,5 @@
 // Estado de la granja compartido por todas las pantallas. Las reglas viven en Rust: aquí solo se pide y se muestra.
-import { invoke } from '@tauri-apps/api/core'
+import { invoke } from '$puente'
 import { I, plato } from './iconos.js'
 import { MATERIALES } from './juego.js'
 import { sonar } from './sonido.svelte.js'
